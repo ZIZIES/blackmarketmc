@@ -6,9 +6,9 @@ import sys
 sys.path.insert(0, 'tools')
 from kits import god  # noqa: E402
 
-OP = [1, 72, 79, 80, 83, 84, 86, 87]          # illegal but not insane
-OPOP = [0, 2, 3, 4, 71, 78, 82, 85, 89]       # tesla, E255, forceop, admin blocks
-MYTH = [6, 7, 8, 9, 10]                       # tesla 99-stacks
+OP = [1, 72, 79, 80, 84, 86, 87]              # illegal but not insane (no 83: it has /op @a commands in it)
+OPOP = [0, 2, 4, 78, 82, 85, 89]              # tesla, E255, admin blocks (no forceop kits: 3, 71)
+MYTH = [6, 7, 8, 10]                         # tesla 99-stacks (no forceop kit: 9)
 
 
 def gear(item, label, **kit):
