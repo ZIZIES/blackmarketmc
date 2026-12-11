@@ -29,4 +29,15 @@ for name, color, sid, n, ench in SUPPLY:
         slot["flight"] = 3
     spec['kits'].append({"name": name, "page": "6", "color": color, "price": 1.0, "lore": ["27 slots of " + sid.replace("_", " ")],
                          "slots": [dict(slot, s=s) for s in range(27)]})
+# mixed gear shulkers, for the echest setups
+GEAR = [
+    ("God Armor Shulker", "black", ["netherite_helmet", "netherite_chestplate", "netherite_leggings", "netherite_boots"] * 6
+     + ["elytra"] * 3),
+    ("God Tools Shulker", "blue", ["netherite_sword", "netherite_pickaxe", "netherite_pickaxe", "netherite_axe",
+                                   "netherite_shovel", "netherite_hoe", "mace", "bow", "crossbow"] * 3),
+]
+for name, color, ids in GEAR:
+    if name not in have:
+        spec['kits'].append({"name": name, "page": "6", "color": color, "price": 1.0, "lore": ["full god gear"],
+                             "slots": [{"s": s, "id": i, "ench": True} for s, i in enumerate(ids)]})
 json.dump(spec, open('catalog/kits.json', 'w'), ensure_ascii=False, indent=1)

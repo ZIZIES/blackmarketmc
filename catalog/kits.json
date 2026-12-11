@@ -17730,6 +17730,298 @@
      "s": 26
     }
    ]
+  },
+  {
+   "name": "God Armor Shulker",
+   "page": "6",
+   "color": "black",
+   "price": 1.0,
+   "lore": [
+    "full god gear"
+   ],
+   "slots": [
+    {
+     "s": 0,
+     "id": "netherite_helmet",
+     "ench": true
+    },
+    {
+     "s": 1,
+     "id": "netherite_chestplate",
+     "ench": true
+    },
+    {
+     "s": 2,
+     "id": "netherite_leggings",
+     "ench": true
+    },
+    {
+     "s": 3,
+     "id": "netherite_boots",
+     "ench": true
+    },
+    {
+     "s": 4,
+     "id": "netherite_helmet",
+     "ench": true
+    },
+    {
+     "s": 5,
+     "id": "netherite_chestplate",
+     "ench": true
+    },
+    {
+     "s": 6,
+     "id": "netherite_leggings",
+     "ench": true
+    },
+    {
+     "s": 7,
+     "id": "netherite_boots",
+     "ench": true
+    },
+    {
+     "s": 8,
+     "id": "netherite_helmet",
+     "ench": true
+    },
+    {
+     "s": 9,
+     "id": "netherite_chestplate",
+     "ench": true
+    },
+    {
+     "s": 10,
+     "id": "netherite_leggings",
+     "ench": true
+    },
+    {
+     "s": 11,
+     "id": "netherite_boots",
+     "ench": true
+    },
+    {
+     "s": 12,
+     "id": "netherite_helmet",
+     "ench": true
+    },
+    {
+     "s": 13,
+     "id": "netherite_chestplate",
+     "ench": true
+    },
+    {
+     "s": 14,
+     "id": "netherite_leggings",
+     "ench": true
+    },
+    {
+     "s": 15,
+     "id": "netherite_boots",
+     "ench": true
+    },
+    {
+     "s": 16,
+     "id": "netherite_helmet",
+     "ench": true
+    },
+    {
+     "s": 17,
+     "id": "netherite_chestplate",
+     "ench": true
+    },
+    {
+     "s": 18,
+     "id": "netherite_leggings",
+     "ench": true
+    },
+    {
+     "s": 19,
+     "id": "netherite_boots",
+     "ench": true
+    },
+    {
+     "s": 20,
+     "id": "netherite_helmet",
+     "ench": true
+    },
+    {
+     "s": 21,
+     "id": "netherite_chestplate",
+     "ench": true
+    },
+    {
+     "s": 22,
+     "id": "netherite_leggings",
+     "ench": true
+    },
+    {
+     "s": 23,
+     "id": "netherite_boots",
+     "ench": true
+    },
+    {
+     "s": 24,
+     "id": "elytra",
+     "ench": true
+    },
+    {
+     "s": 25,
+     "id": "elytra",
+     "ench": true
+    },
+    {
+     "s": 26,
+     "id": "elytra",
+     "ench": true
+    }
+   ]
+  },
+  {
+   "name": "God Tools Shulker",
+   "page": "6",
+   "color": "blue",
+   "price": 1.0,
+   "lore": [
+    "full god gear"
+   ],
+   "slots": [
+    {
+     "s": 0,
+     "id": "netherite_sword",
+     "ench": true
+    },
+    {
+     "s": 1,
+     "id": "netherite_pickaxe",
+     "ench": true
+    },
+    {
+     "s": 2,
+     "id": "netherite_pickaxe",
+     "ench": true
+    },
+    {
+     "s": 3,
+     "id": "netherite_axe",
+     "ench": true
+    },
+    {
+     "s": 4,
+     "id": "netherite_shovel",
+     "ench": true
+    },
+    {
+     "s": 5,
+     "id": "netherite_hoe",
+     "ench": true
+    },
+    {
+     "s": 6,
+     "id": "mace",
+     "ench": true
+    },
+    {
+     "s": 7,
+     "id": "bow",
+     "ench": true
+    },
+    {
+     "s": 8,
+     "id": "crossbow",
+     "ench": true
+    },
+    {
+     "s": 9,
+     "id": "netherite_sword",
+     "ench": true
+    },
+    {
+     "s": 10,
+     "id": "netherite_pickaxe",
+     "ench": true
+    },
+    {
+     "s": 11,
+     "id": "netherite_pickaxe",
+     "ench": true
+    },
+    {
+     "s": 12,
+     "id": "netherite_axe",
+     "ench": true
+    },
+    {
+     "s": 13,
+     "id": "netherite_shovel",
+     "ench": true
+    },
+    {
+     "s": 14,
+     "id": "netherite_hoe",
+     "ench": true
+    },
+    {
+     "s": 15,
+     "id": "mace",
+     "ench": true
+    },
+    {
+     "s": 16,
+     "id": "bow",
+     "ench": true
+    },
+    {
+     "s": 17,
+     "id": "crossbow",
+     "ench": true
+    },
+    {
+     "s": 18,
+     "id": "netherite_sword",
+     "ench": true
+    },
+    {
+     "s": 19,
+     "id": "netherite_pickaxe",
+     "ench": true
+    },
+    {
+     "s": 20,
+     "id": "netherite_pickaxe",
+     "ench": true
+    },
+    {
+     "s": 21,
+     "id": "netherite_axe",
+     "ench": true
+    },
+    {
+     "s": 22,
+     "id": "netherite_shovel",
+     "ench": true
+    },
+    {
+     "s": 23,
+     "id": "netherite_hoe",
+     "ench": true
+    },
+    {
+     "s": 24,
+     "id": "mace",
+     "ench": true
+    },
+    {
+     "s": 25,
+     "id": "bow",
+     "ench": true
+    },
+    {
+     "s": 26,
+     "id": "crossbow",
+     "ench": true
+    }
+   ]
   }
  ]
 }

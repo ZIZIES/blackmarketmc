@@ -4035,6 +4035,22 @@
       "hidden": false,
       "name": "Sand Shulker",
       "page": "6"
+    },
+    {
+      "idx": 470,
+      "key": "696c2f42433a2bb9",
+      "price": 125.6,
+      "hidden": false,
+      "name": "God Armor Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 471,
+      "key": "a1b71259d04b56a7",
+      "price": 144.0,
+      "hidden": false,
+      "name": "God Tools Shulker",
+      "page": "6"
     }
   ],
   "lootboxes": [

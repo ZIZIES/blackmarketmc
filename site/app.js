@@ -14,7 +14,7 @@ let R = null;            // rules
 const BY = new Map();    // idx -> item (exclusives too, they're just not listed)
 const state = { cat: 'all', q: '', sort: 'rec', cart: new Map(), mode: 'random' };
 // category order on the site; anything not listed goes after
-const ORDER = ['loot', 'sets', '4', '5', '6', '7', '3'];
+const ORDER = ['loot', '4', '5', '6', '7', '3', 'sets'];
 const rank = (pg) => (ORDER.indexOf(pg) + 1) || 99;
 const img = (dir, name) => `${dir}/${name}.png?v=${CAT.v}`;
 
@@ -251,7 +251,7 @@ function renderGrid() {
   $('#cat-n').textContent = `${list.length} item${list.length === 1 ? '' : 's'}${state.q ? ` matching "${state.q}"` : ''}`;
   g.innerHTML = list.length ? list.map((it) => {
     const q = state.cart.get(it.i) || 0;
-    const sub = it.parts ? `${it.count} shulkers` : it.lb ? `lootbox${it.g != null ? ` · ${esc(it.lb[it.g].t)}+ guaranteed` : ''}`
+    const sub = it.parts ? `<b>${it.count} shulkers</b> · full ${it.count > 27 ? 'double chest' : 'ender chest'}` : it.lb ? `lootbox${it.g != null ? ` · ${esc(it.lb[it.g].t)}+ guaranteed` : ''}`
       : it.in ? `${it.in.length} stack${it.in.length > 1 ? 's' : ''} inside` : pretty(it.id);
     return `<article class="card${q ? ' in-cart' : ''}${it.lb ? ' loot' : ''}" data-i="${it.i}" tabindex="0">
       ${pictureHTML(it)}
