@@ -79,6 +79,7 @@ const slotHTML = (id, count, ench) =>
 
 /** the card / tile picture: contents grid if it's a container, else the item big */
 function pictureHTML(it, cls = 'pic') {
+  if (it.parts && it.pic) return `<div class="${cls}"><img src="${img('thumbs', it.pic)}" alt="" loading="lazy"></div>`;
   if (it.parts) return pictureHTML(BY.get(it.parts[0][0]), cls);
   if (it.lb) return `<div class="${cls} lootpic" style="--lc:${esc(it.n[0][1] || '#55ffff')}">${iconHTML('chest', true)}
     <span class="lootn">${it.r || 1} random stack${(it.r || 1) > 1 ? 's' : ''}</span></div>`;
@@ -127,6 +128,7 @@ async function loadBundles() {
   const sets = list.filter((b) => b.parts.every(([i]) => real.has(i))).map((b, n) => ({
     i: -(n + 1), pg: 'sets', id: real.get(b.parts[0][0]).id, n: [[b.name, '#ffb02e']], d: b.desc, parts: b.parts,
     p: b.parts.reduce((a, [i, q]) => a + real.get(i).p * q, 0), count: b.parts.reduce((a, [, q]) => a + q, 0),
+    pic: b.parts.reduce((a, [, q]) => a + q, 0) <= 27 ? 'b' + (n + 1) : null,
     shulkers: b.parts.reduce((a, [i, q]) => a + (real.get(i).loose ? 0 : q), 0),
   }));
   if (!sets.length) return;
@@ -287,6 +289,7 @@ function openDetail(i) {
     html += `<div class="shot"><img src="${img('shots', it.i)}" alt="what's inside ${esc(it._name)}"
       onerror="this.parentNode.innerHTML=window.bmGrid(${it.i})"></div>`;
   }
+  if (it.pic) html += `<div class="shot"><img src="${img('shots', it.pic)}" alt="what the ender chest looks like"></div>`;
   html += buy;
   if (it.parts) {
     html += `<div><p class="lb-desc">${esc(it.d)}</p><h4>What you get</h4><ul class="prizes">${it.parts.map(([i, q]) =>
