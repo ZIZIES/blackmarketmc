@@ -4287,14 +4287,14 @@
     },
     {
       "name": "Forbidden Chest",
-      "price": 1.49,
+      "price": 0.99,
       "color": "#FFAA00",
-      "description": "god gear and kits. about 1 in 4 has something illegal, 1 in 25 has tesla-tier op shit, and somewhere in here is a 99-stack.",
+      "description": "god gear and kits. about 1 in 5 has something illegal, 1 in 40 has tesla-tier op shit, and somewhere in here is a 99-stack.",
       "rolls": 27,
       "tiers": [
         {
           "name": "rare",
-          "weight": 975000,
+          "weight": 975499,
           "give": [
             {
               "give": "minecraft:netherite_helmet[enchantments={protection:4,respiration:3,aqua_affinity:1,unbreaking:3,mending:1}]",
@@ -4334,12 +4334,12 @@
         },
         {
           "name": "jackpot",
-          "weight": 12500,
+          "weight": 20000,
           "from": 0.25
         },
         {
           "name": "contraband",
-          "weight": 10600,
+          "weight": 4000,
           "idx": [
             1,
             72,
@@ -4354,7 +4354,7 @@
         },
         {
           "name": "forbidden",
-          "weight": 1500,
+          "weight": 500,
           "idx": [
             0,
             2,
@@ -4370,7 +4370,7 @@
         },
         {
           "name": "mythic",
-          "weight": 2,
+          "weight": 1,
           "idx": [
             6,
             7,

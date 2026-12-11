@@ -13,6 +13,9 @@ let CAT = null;          // whole catalog.json
 let R = null;            // rules
 const BY = new Map();    // idx -> item (exclusives too, they're just not listed)
 const state = { cat: 'all', q: '', sort: 'rec', cart: new Map(), mode: 'random' };
+// category order on the site; anything not listed goes after
+const ORDER = ['loot', '4', '5', '6', '7', '3'];
+const rank = (pg) => (ORDER.indexOf(pg) + 1) || 99;
 const img = (dir, name) => `${dir}/${name}.png?v=${CAT.v}`;
 
 // ------------------------------------------------------------------ money (integer centitokens)
@@ -120,11 +123,12 @@ const listed = () => CAT.items.filter((it) => !it.x);
 function categories() {
   const counts = new Map();
   for (const it of listed()) counts.set(it.pg, (counts.get(it.pg) || 0) + 1);
-  return CAT.pages.filter((p) => counts.get(p.id)).map((p) => ({ ...p, n: counts.get(p.id) }));
+  return CAT.pages.filter((p) => counts.get(p.id)).map((p) => ({ ...p, n: counts.get(p.id) }))
+    .sort((a, b) => rank(a.id) - rank(b.id));
 }
 
 const SORTS = {
-  rec: (a, b) => a._n - b._n,
+  rec: (a, b) => rank(a.pg) - rank(b.pg) || a._n - b._n,
   'price-asc': (a, b) => a.p - b.p || a._n - b._n,
   'price-desc': (a, b) => b.p - a.p || a._n - b._n,
   'name-asc': (a, b) => a._name.localeCompare(b._name) || a._n - b._n,
@@ -153,6 +157,7 @@ function route() {
     renderHow();
   } else {
     renderHome();
+    if (view === 'i') openDetail(+arg);
   }
   window.scrollTo(0, 0);
 }
@@ -312,7 +317,10 @@ function lootHTML(it) {
   const rolls = it.r || 1;
   const tiers = it.lb.slice().reverse().map((t) => {
     const p = t.w / it.tw;
-    const perChest = 1 - Math.pow(1 - p, rolls);
+    // the guarantee reroll adds to the odds of every tier at or above it
+    const gw = it.g != null ? it.lb.slice(it.g).reduce((a, x) => a + x.w, 0) / it.tw : 0;
+    const extra = it.g != null && it.lb.indexOf(t) >= it.g ? Math.pow(1 - gw, rolls) * (p / gw) : 0;
+    const perChest = Math.min(1, 1 - Math.pow(1 - p, rolls) + extra);
     const rows = t.x.map((x) => {
       const target = x.i != null && BY.has(x.i);
       const worth = target ? `${tk(BY.get(x.i).p)} tk` : '';
