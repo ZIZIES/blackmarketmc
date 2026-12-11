@@ -80,7 +80,13 @@ final class Catalog {
             int idx = o.get("i").getAsInt();
             String name = o.get("n").getAsString();
             try {
-                ItemStack stack = ItemStack.deserializeBytes(Base64.getDecoder().decode(o.get("nbt").getAsString()));
+                ItemStack stack;
+                if (o.has("give")) {  // a loose item, written in /give syntax
+                    stack = Bukkit.getItemFactory().createItemStack(o.get("give").getAsString());
+                    stack.setAmount(Math.max(1, Math.min(o.get("c").getAsInt(), stack.getMaxStackSize())));
+                } else {
+                    stack = ItemStack.deserializeBytes(Base64.getDecoder().decode(o.get("nbt").getAsString()));
+                }
                 if (stack.isEmpty()) throw new IllegalStateException("deserialized to air");
                 fixOversized(stack, idx, name, keepOversized, log);
                 String shown = name.isBlank() ? stack.getType().getKey().getKey() : name;

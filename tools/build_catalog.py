@@ -481,7 +481,7 @@ def main():
 
     # ---- stable indexes
     by_key = {e["key"]: e for e in shop["items"]}
-    next_idx = max([e["idx"] for e in shop["items"]] + [b["idx"] for b in shop["lootboxes"] if "idx" in b]
+    next_idx = max([o["idx"] for o in shop.get("loose", []) if "idx" in o] + [e["idx"] for e in shop["items"]] + [b["idx"] for b in shop["lootboxes"] if "idx" in b]
                    + [z["idx"] for b in shop["lootboxes"] for z in b.get("sizes", []) if "idx" in z]
                    + list(shop.get("retired_idx", [])),
                    default=-1) + 1
@@ -700,6 +700,17 @@ def main():
             ev_report.append("  lootbox #%d %s: %s tk, expected value %s tk (%d%%)"
                              % (idx, vname, fmt_tokens(price_ct), fmt_tokens(round(ev)),
                                 round(100 * ev / price_ct) if price_ct else 0))
+    # ---- loose items: plain /give stacks, only sold as part of the site's bundles
+    for o in shop.get("loose", []):
+        idx = claim_idx(o, "loose item " + o["name"])
+        price_ct = tokens_to_ct(o["price"], "price of " + o["name"])
+        plugin_items.append({"i": idx, "p": price_ct, "n": o["name"], "give": o["give"], "c": o["count"]})
+        s = {"i": idx, "p": price_ct, "pg": "loose", "loose": 1, "id": o["id"], "c": o["count"],
+             "n": [[o["name"] + (" x%d" % o["count"] if o["count"] > 1 else ""), None, ""]]}
+        if o.get("ench"):
+            s["e"] = o["ench"]
+        site_items.append(s)
+
     for i in sorted(exclusive):
         plugin_items.append(plugin_item(by_idx[i], False))
         s = site_item(by_idx[i])

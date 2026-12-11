@@ -45,6 +45,7 @@ function segsHTML(segs) {
 }
 const nameOf = (it) => plain(it.n).trim() || pretty(it.id);
 const nameHTML = (it) => (plain(it.n).trim() ? segsHTML(it.n) : esc(it._name));
+const contents = (it) => `${it.shulkers} shulkers${it.count > it.shulkers ? ' + loose gear' : ''}`;
 const slotsOf = (i) => (BY.get(i)?.s || 1);
 
 // ------------------------------------------------------------------ icons
@@ -126,6 +127,7 @@ async function loadBundles() {
   const sets = list.filter((b) => b.parts.every(([i]) => real.has(i))).map((b, n) => ({
     i: -(n + 1), pg: 'sets', id: real.get(b.parts[0][0]).id, n: [[b.name, '#ffb02e']], d: b.desc, parts: b.parts,
     p: b.parts.reduce((a, [i, q]) => a + real.get(i).p * q, 0), count: b.parts.reduce((a, [, q]) => a + q, 0),
+    shulkers: b.parts.reduce((a, [i, q]) => a + (real.get(i).loose ? 0 : q), 0),
   }));
   if (!sets.length) return;
   CAT.items.push(...sets);
@@ -133,7 +135,7 @@ async function loadBundles() {
 }
 
 // ------------------------------------------------------------------ catalog helpers
-const listed = () => CAT.items.filter((it) => !it.x);
+const listed = () => CAT.items.filter((it) => !it.x && !it.loose);
 
 function categories() {
   const counts = new Map();
@@ -251,7 +253,7 @@ function renderGrid() {
   $('#cat-n').textContent = `${list.length} item${list.length === 1 ? '' : 's'}${state.q ? ` matching "${state.q}"` : ''}`;
   g.innerHTML = list.length ? list.map((it) => {
     const q = state.cart.get(it.i) || 0;
-    const sub = it.parts ? `<b>${it.count} shulkers</b> · full ${it.count > 27 ? 'double chest' : 'ender chest'}` : it.lb ? `lootbox${it.g != null ? ` · ${esc(it.lb[it.g].t)}+ guaranteed` : ''}`
+    const sub = it.parts ? `<b>${contents(it)}</b> · ${it.count > 27 ? 'double chest' : 'ender chest'}` : it.lb ? `lootbox${it.g != null ? ` · ${esc(it.lb[it.g].t)}+ guaranteed` : ''}`
       : it.in ? `${it.in.length} stack${it.in.length > 1 ? 's' : ''} inside` : pretty(it.id);
     return `<article class="card${q ? ' in-cart' : ''}${it.lb ? ' loot' : ''}" data-i="${it.i}" tabindex="0">
       ${pictureHTML(it)}
@@ -279,7 +281,7 @@ function openDetail(i) {
   let html = `<div class="d-head">
     ${from != null ? `<button class="icon-btn" data-open="${from}" aria-label="Back">‹</button>` : ''}
     <div class="d-title"><h3>${nameHTML(it)}</h3>
-    <div class="meta">${it.i < 0 ? '' : `#${it.i} · `}${it.parts ? `${it.count} shulkers` : it.lb ? `lootbox · ${it.s || 1} slots` : `${pretty(it.id)} · 1 slot`}</div></div>
+    <div class="meta">${it.i < 0 ? '' : `#${it.i} · `}${it.parts ? contents(it) : it.lb ? `lootbox · ${it.s || 1} slots` : `${pretty(it.id)} · 1 slot`}</div></div>
     <button class="icon-btn" data-close aria-label="Close">&times;</button></div><div class="d-body">`;
   if (it.in) {
     html += `<div class="shot"><img src="${img('shots', it.i)}" alt="what's inside ${esc(it._name)}"

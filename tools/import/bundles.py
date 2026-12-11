@@ -20,22 +20,25 @@ def spread(ids, total):
     return [[i, q] for i, q in out.items()]
 
 
-# every echest setup has the essentials, then its own extras. each adds up to 27
-ESSENTIALS = [("God Armor Shulker", 2), ("God Tools Shulker", 2), ("Totem Shulker", 4), ("Elytra Shulker", 1),
-              ("Rocket Shulker", 2), ("Golden Carrot Shulker", 1), ("XP Bottle Shulker", 2), ("Ender Pearl Shulker", 1)]
+# an echest is 27 slots: a few shulkers up front, then loose stuff you grab and go with
+SHULKERS = [("God Armor Shulker", 1), ("God Tools Shulker", 1), ("Totem Shulker", 2), ("Elytra Shulker", 1),
+            ("Rocket Shulker", 2), ("XP Bottle Shulker", 1)]
+LOOSE = [("God Helmet", 1), ("God Chestplate", 1), ("God Leggings", 1), ("God Boots", 1), ("God Elytra", 1),
+         ("God Sword", 1), ("God Pickaxe", 1), ("Totem of Undying", 2), ("Ender Chests x64", 2),
+         ("God Apples x64", 1), ("Golden Carrots x64", 1), ("Rockets x64", 1), ("Ender Pearls x16", 1)]
 
 
-def echest(*extras):
-    return parts(*ESSENTIALS, *extras)
+def echest(extras):
+    return parts(*SHULKERS) + extras + parts(*LOOSE)
 
 
 bundles = [
-    ("PvP Echest Setup", "everything for a fight: armor, tools, totems, elytras, crystals, gapples.", echest(
-        (PVP, 5), ("End Crystal Shulker", 3), ("Obsidian Shulker", 1), ("Gapple Shulker", 2), ("God Apple Shulker", 1))),
-    ("Traveler Echest Setup", "everything you need plus a mountain of rockets and spare elytras.", echest(
-        ("Rocket Shulker", 7), ("Elytra Shulker", 3), ("Gapple Shulker", 1), (PVP, 1))),
-    ("Builder Echest Setup", "your gear plus 12 shulkers of blocks.",
-     echest() + spread(builds, 12)),
+    ("PvP Echest Setup", "shulkers of armor, tools, totems and crystals, plus a full set to put on right away.",
+     echest(parts(("End Crystal Shulker", 2), ("Obsidian Shulker", 1), ("Gapple Shulker", 1)))),
+    ("Traveler Echest Setup", "gear up and fly: extra rockets and elytras for a million block trip.",
+     echest(parts(("Rocket Shulker", 2), ("Elytra Shulker", 2)))),
+    ("Builder Echest Setup", "your gear, some loose essentials and 4 shulkers of blocks.",
+     echest(spread(builds, 4))),
     ("Building Dub", "a double chest of blocks.", spread(builds, 54)),
     ("PvP Kit Dub", "54 PvP kits. die all you want.", parts((PVP, 54))),
 ] + [("%s Dub" % name.replace(" Shulker", ""), "a double chest: 54 %ss." % name.lower(), parts((name, 54)))

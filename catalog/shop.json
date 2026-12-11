@@ -4512,5 +4512,153 @@
     347,
     348
   ],
-  "_dollar_prices": true
+  "_dollar_prices": true,
+  "loose": [
+    {
+      "name": "God Helmet",
+      "id": "netherite_helmet",
+      "count": 1,
+      "give": "minecraft:netherite_helmet[enchantments={protection:4,respiration:3,aqua_affinity:1,unbreaking:3,mending:1}]",
+      "price": 5.0,
+      "ench": [
+        "Protection 4",
+        "Respiration 3",
+        "Aqua Affinity 1",
+        "Unbreaking 3",
+        "Mending 1"
+      ],
+      "idx": 472
+    },
+    {
+      "name": "God Chestplate",
+      "id": "netherite_chestplate",
+      "count": 1,
+      "give": "minecraft:netherite_chestplate[enchantments={protection:4,unbreaking:3,mending:1}]",
+      "price": 5.0,
+      "ench": [
+        "Protection 4",
+        "Unbreaking 3",
+        "Mending 1"
+      ],
+      "idx": 473
+    },
+    {
+      "name": "God Leggings",
+      "id": "netherite_leggings",
+      "count": 1,
+      "give": "minecraft:netherite_leggings[enchantments={protection:4,unbreaking:3,mending:1}]",
+      "price": 5.0,
+      "ench": [
+        "Protection 4",
+        "Unbreaking 3",
+        "Mending 1"
+      ],
+      "idx": 474
+    },
+    {
+      "name": "God Boots",
+      "id": "netherite_boots",
+      "count": 1,
+      "give": "minecraft:netherite_boots[enchantments={protection:4,feather_falling:4,depth_strider:3,unbreaking:3,mending:1}]",
+      "price": 5.0,
+      "ench": [
+        "Protection 4",
+        "Feather Falling 4",
+        "Depth Strider 3",
+        "Unbreaking 3",
+        "Mending 1"
+      ],
+      "idx": 475
+    },
+    {
+      "name": "God Elytra",
+      "id": "elytra",
+      "count": 1,
+      "give": "minecraft:elytra[enchantments={unbreaking:3,mending:1}]",
+      "price": 1.85,
+      "ench": [
+        "Unbreaking 3",
+        "Mending 1"
+      ],
+      "idx": 476
+    },
+    {
+      "name": "God Sword",
+      "id": "netherite_sword",
+      "count": 1,
+      "give": "minecraft:netherite_sword[enchantments={sharpness:5,looting:3,fire_aspect:2,sweeping_edge:3,unbreaking:3,mending:1}]",
+      "price": 5.0,
+      "ench": [
+        "Sharpness 5",
+        "Looting 3",
+        "Fire Aspect 2",
+        "Sweeping Edge 3",
+        "Unbreaking 3",
+        "Mending 1"
+      ],
+      "idx": 477
+    },
+    {
+      "name": "God Pickaxe",
+      "id": "netherite_pickaxe",
+      "count": 1,
+      "give": "minecraft:netherite_pickaxe[enchantments={efficiency:5,silk_touch:1,unbreaking:3,mending:1}]",
+      "price": 5.0,
+      "ench": [
+        "Efficiency 5",
+        "Silk Touch 1",
+        "Unbreaking 3",
+        "Mending 1"
+      ],
+      "idx": 478
+    },
+    {
+      "name": "Totem of Undying",
+      "id": "totem_of_undying",
+      "count": 1,
+      "give": "minecraft:totem_of_undying",
+      "price": 0.9,
+      "idx": 479
+    },
+    {
+      "name": "Ender Chests",
+      "id": "ender_chest",
+      "count": 64,
+      "give": "minecraft:ender_chest",
+      "price": 0.96,
+      "idx": 480
+    },
+    {
+      "name": "God Apples",
+      "id": "enchanted_golden_apple",
+      "count": 64,
+      "give": "minecraft:enchanted_golden_apple",
+      "price": 9.6,
+      "idx": 481
+    },
+    {
+      "name": "Golden Carrots",
+      "id": "golden_carrot",
+      "count": 64,
+      "give": "minecraft:golden_carrot",
+      "price": 0.13,
+      "idx": 482
+    },
+    {
+      "name": "Rockets",
+      "id": "firework_rocket",
+      "count": 64,
+      "give": "minecraft:firework_rocket[fireworks={flight_duration:3}]",
+      "price": 0.32,
+      "idx": 483
+    },
+    {
+      "name": "Ender Pearls",
+      "id": "ender_pearl",
+      "count": 16,
+      "give": "minecraft:ender_pearl",
+      "price": 0.4,
+      "idx": 484
+    }
+  ]
 }
