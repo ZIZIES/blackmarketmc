@@ -3938,12 +3938,12 @@
       "name": "Mystery Chest",
       "price": 0.02,
       "color": "#55FFFF",
-      "description": "a whole chest of 27 random stacks. mostly junk, some pvp stuff, and now and then a full kit.",
+      "description": "a whole chest of 27 random stacks. mostly junk, some pvp stuff, and once in a blue moon a full kit.",
       "rolls": 27,
       "tiers": [
         {
           "name": "junk",
-          "weight": 6000,
+          "weight": 7000,
           "give": [
             "minecraft:dirt 64",
             "minecraft:cobblestone 64",
@@ -3966,7 +3966,7 @@
         },
         {
           "name": "useful",
-          "weight": 3000,
+          "weight": 2400,
           "give": [
             "minecraft:obsidian 64",
             "minecraft:ender_pearl 16",
@@ -3990,11 +3990,11 @@
             "minecraft:ender_chest 8",
             "minecraft:anvil 4"
           ],
-          "worth": 0.004
+          "worth": 0.001
         },
         {
           "name": "good",
-          "weight": 800,
+          "weight": 500,
           "give": [
             "minecraft:totem_of_undying",
             "minecraft:end_crystal 64",
@@ -4018,11 +4018,11 @@
             "minecraft:experience_bottle 64",
             "minecraft:ender_pearl 16"
           ],
-          "worth": 0.004
+          "worth": 0.0025
         },
         {
           "name": "rare",
-          "weight": 180,
+          "weight": 92,
           "give": [
             {
               "give": "minecraft:netherite_helmet[enchantments={protection:4,respiration:3,aqua_affinity:1,unbreaking:3,mending:1}]",
@@ -4058,13 +4058,13 @@
             "minecraft:totem_of_undying",
             "minecraft:end_crystal 64"
           ],
-          "worth": 0.01
+          "worth": 0.008
         },
         {
           "name": "jackpot",
-          "weight": 20,
-          "from": 0.1,
-          "to": 0.49,
+          "weight": 8,
+          "from": 0.03,
+          "to": 0.25,
           "announce": true
         }
       ],
@@ -4104,11 +4104,11 @@
             "minecraft:ender_chest 8",
             "minecraft:anvil 4"
           ],
-          "worth": 0.004
+          "worth": 0.003
         },
         {
           "name": "good",
-          "weight": 3000,
+          "weight": 3100,
           "give": [
             "minecraft:totem_of_undying",
             "minecraft:end_crystal 64",
@@ -4132,11 +4132,11 @@
             "minecraft:experience_bottle 64",
             "minecraft:ender_pearl 16"
           ],
-          "worth": 0.004
+          "worth": 0.003
         },
         {
           "name": "rare",
-          "weight": 850,
+          "weight": 840,
           "give": [
             {
               "give": "minecraft:netherite_helmet[enchantments={protection:4,respiration:3,aqua_affinity:1,unbreaking:3,mending:1}]",
@@ -4176,9 +4176,9 @@
         },
         {
           "name": "jackpot",
-          "weight": 150,
-          "from": 0.15,
-          "to": 0.99,
+          "weight": 60,
+          "from": 0.1,
+          "to": 0.35,
           "announce": true
         }
       ],
@@ -4189,12 +4189,12 @@
       "name": "Contraband Chest",
       "price": 0.49,
       "color": "#FF55FF",
-      "description": "pvp loot and kits, and about 1 in 4 chests has something straight up illegal in it.",
+      "description": "pvp loot with at least one full kit, and a small shot at something straight up illegal.",
       "rolls": 27,
       "tiers": [
         {
           "name": "good",
-          "weight": 6000,
+          "weight": 6690,
           "give": [
             "minecraft:totem_of_undying",
             "minecraft:end_crystal 64",
@@ -4262,13 +4262,13 @@
         },
         {
           "name": "jackpot",
-          "weight": 900,
-          "from": 0.25,
-          "announce": false
+          "weight": 300,
+          "from": 0.1,
+          "to": 0.35
         },
         {
           "name": "contraband",
-          "weight": 100,
+          "weight": 10,
           "idx": [
             1,
             72,
@@ -4287,14 +4287,14 @@
     },
     {
       "name": "Forbidden Chest",
-      "price": 0.99,
+      "price": 1.49,
       "color": "#FFAA00",
-      "description": "always at least one illegal shulker. 1 in ~75 chests has tesla-tier op shit. somewhere in here is a 99-stack.",
+      "description": "god gear and kits. about 1 in 4 has something illegal, 1 in 25 has tesla-tier op shit, and somewhere in here is a 99-stack.",
       "rolls": 27,
       "tiers": [
         {
           "name": "rare",
-          "weight": 6500,
+          "weight": 975000,
           "give": [
             {
               "give": "minecraft:netherite_helmet[enchantments={protection:4,respiration:3,aqua_affinity:1,unbreaking:3,mending:1}]",
@@ -4334,12 +4334,12 @@
         },
         {
           "name": "jackpot",
-          "weight": 3000,
+          "weight": 12500,
           "from": 0.25
         },
         {
           "name": "contraband",
-          "weight": 445,
+          "weight": 10600,
           "idx": [
             1,
             72,
@@ -4354,7 +4354,7 @@
         },
         {
           "name": "forbidden",
-          "weight": 50,
+          "weight": 1500,
           "idx": [
             0,
             2,
@@ -4381,7 +4381,7 @@
           "announce": true
         }
       ],
-      "guarantee": "contraband",
+      "guarantee": "jackpot",
       "idx": 456
     }
   ],
