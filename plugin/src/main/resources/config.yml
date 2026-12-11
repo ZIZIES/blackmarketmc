@@ -1,0 +1,52 @@
+# BlackMarket config. Prices, fees and limits are NOT here: they live in catalog/shop.json
+# and reach the plugin through catalog.json (tools/build_catalog.py), so the site and the
+# plugin can't disagree. /bm reload picks up changes to both files.
+
+# world the stashes go in (overworld)
+world: world
+
+# shown in /bm help
+site-url: ""
+
+# true: pasting an order only quotes it, the player types /bm ok to pay.
+# protects against typos and against a stale site showing old prices.
+confirm: true
+confirm-timeout-seconds: 60
+
+# per player, counted from when an order starts
+cooldown-seconds: 5
+
+# deliveries generate/load chunks; this caps how many run at once
+max-concurrent-deliveries: 2
+
+# hotbars can hold stacks bigger than the item allows (99 shulker boxes in one slot).
+# containers clamp those on insert.
+#   keep  -> add a max_stack_size component so the 99 survives (closest to the saved item)
+#   clamp -> sell them at the normal max stack, like vanilla would
+oversized-stacks: keep
+
+# min distance (blocks) between stashes, so the first buyer to reach a spot doesn't find
+# someone else's order next to theirs. 0 = off. remembered across restarts via orders.log
+stash-spacing: 96
+
+# where stashes can go, tried in random order per order.
+#   dungeon                -> spawner room chest (found by scanning chunks, dungeons aren't "structures")
+#   minecraft:<structure>  -> any vanilla structure: chests/barrels/chest minecarts inside it get used,
+#                             and if it has none an extra chest is hidden in it.
+#   more ideas: minecraft:desert_pyramid, minecraft:shipwreck, minecraft:igloo, minecraft:ruined_portal
+sources:
+  - minecraft:mineshaft
+  - minecraft:mineshaft_mesa
+  - dungeon
+
+search:
+  # search centers tried before giving up (1st = region center, then random points inside it)
+  attempts: 4
+  # cap for locateNearestStructure, in chunks. it runs on the main thread, keep it sane
+  locate-radius-chunks: 48
+  # chunks loaded around a found structure to look for containers: (2r+1)^2
+  structure-scan-radius-chunks: 2
+  # chunks loaded around each search center to look for dungeons: (2r+1)^2
+  dungeon-scan-radius-chunks: 3
+  # how long to wait for entity data (minecarts) after chunks load
+  entity-load-timeout-ticks: 100

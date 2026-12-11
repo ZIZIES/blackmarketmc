@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Black Market</title>
+  <meta name="description" content="Kits and loot for the server. Build a cart, paste one command in game, go dig up your stash.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/" aria-label="Black Market home">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="word">BLACK MARKET</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/c/all" data-nav="shop">Shop</a>
+      <a href="#/c/loot" data-nav="loot">Lootboxes</a>
+      <a href="#/how" data-nav="how">How it works</a>
+    </nav>
+    <form class="search" id="search-form" role="search">
+      <input id="q" type="search" placeholder="search kits, items, enchants" autocomplete="off" aria-label="Search">
+    </form>
+    <button id="cart-btn" class="cart-btn" aria-label="Open cart">
+      <span class="cart-ico" aria-hidden="true"></span><span id="cart-count" class="badge" hidden>0</span>
+      <span id="cart-sum" class="mono">0.00 tk</span>
+    </button>
+  </header>
+
+  <main id="view" class="view"><p class="status">loading catalog...</p></main>
+
+  <footer class="foot">
+    <span>prices in tokens · 1 token = <span id="foot-money">$1,000</span> in-game money</span>
+    <span id="foot-ver" class="mono"></span>
+  </footer>
+
+  <div id="scrim" class="scrim" hidden></div>
+  <aside id="cart" class="cart" aria-label="Cart" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Cart</h2>
+      <button id="cart-close" class="icon-btn" aria-label="Close cart">&times;</button>
+    </div>
+    <div id="cart-lines" class="cart-lines"></div>
+    <div class="slots">
+      <div class="slots-bar"><span id="slots-fill"></span></div>
+      <span id="slots-text" class="mono"></span>
+    </div>
+
+    <fieldset class="delivery">
+      <legend>Delivery</legend>
+      <label class="radio"><input type="radio" name="dl" value="random" checked>
+        <span><b>Random</b> <em id="random-desc"></em></span></label>
+      <label class="radio"><input type="radio" name="dl" value="region">
+        <span><b>Pick a region</b> <em id="region-desc"></em></span></label>
+      <div id="region" class="region" hidden>
+        <div class="coords">
+          <label>x from <input id="x1" inputmode="numeric" placeholder="5000"></label>
+          <label>x to <input id="x2" inputmode="numeric" placeholder="10000"></label>
+          <label>z from <input id="z1" inputmode="numeric" placeholder="-3000"></label>
+          <label>z to <input id="z2" inputmode="numeric" placeholder="2000"></label>
+        </div>
+        <svg id="map" class="map" viewBox="-1 -1 2 2" aria-label="Region preview"></svg>
+        <p id="region-msg" class="hint"></p>
+      </div>
+    </fieldset>
+
+    <dl class="totals">
+      <dt>items</dt><dd id="t-items" class="mono"></dd>
+      <dt>delivery</dt><dd id="t-fee" class="mono"></dd>
+      <dt class="grand">total</dt><dd id="t-total" class="mono grand"></dd>
+    </dl>
+
+    <div id="cmds" class="cmds"></div>
+    <button id="clear" class="ghost">clear cart</button>
+  </aside>
+
+  <dialog id="detail" class="detail"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

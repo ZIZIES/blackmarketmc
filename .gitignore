@@ -1,0 +1,4 @@
+plugin/build/
+# generated, goes to the server via build.sh --deploy (site/catalog.json IS committed, vercel serves it)
+plugin/catalog.json
+__pycache__/

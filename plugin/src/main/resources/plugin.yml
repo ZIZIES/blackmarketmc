@@ -1,0 +1,22 @@
+name: BlackMarket
+version: 0.1.0
+main: blackmarket.BlackMarket
+api-version: '26.3'
+description: Web cart -> /bm command -> loot stashed in a mineshaft or dungeon
+depend: [Vault]
+softdepend: [Essentials]
+
+commands:
+  bm:
+    description: Black market. Build a cart on the site, paste the command.
+    usage: /bm <idx[:qty],...> [r <x1> <x2> <z1> <z2>]
+    aliases: [blackmarket]
+    permission: blackmarket.use
+
+permissions:
+  blackmarket.use:
+    description: Buy from the black market
+    default: true
+  blackmarket.admin:
+    description: /bm test, /bm reload, no cooldown
+    default: op
