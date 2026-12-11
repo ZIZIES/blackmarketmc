@@ -15778,6 +15778,1958 @@
    },
    "swift": true,
    "soul": true
+  },
+  {
+   "name": "Elytra Shulker",
+   "page": "6",
+   "color": "purple",
+   "price": 1.0,
+   "lore": [
+    "27 slots of elytra"
+   ],
+   "slots": [
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 0
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 1
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 2
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 3
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 4
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 5
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 6
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 7
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 8
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 9
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 10
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 11
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 12
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 13
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 14
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 15
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 16
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 17
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 18
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 19
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 20
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 21
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 22
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 23
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 24
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 25
+    },
+    {
+     "id": "elytra",
+     "c": 1,
+     "ench": true,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "Totem Shulker",
+   "page": "6",
+   "color": "yellow",
+   "price": 1.0,
+   "lore": [
+    "27 slots of totem of undying"
+   ],
+   "slots": [
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 0
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 1
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 2
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 3
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 4
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 5
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 6
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 7
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 8
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 9
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 10
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 11
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 12
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 13
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 14
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 15
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 16
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 17
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 18
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 19
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 20
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 21
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 22
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 23
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 24
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 25
+    },
+    {
+     "id": "totem_of_undying",
+     "c": 1,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "God Apple Shulker",
+   "page": "6",
+   "color": "orange",
+   "price": 1.0,
+   "lore": [
+    "27 slots of enchanted golden apple"
+   ],
+   "slots": [
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 0
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 1
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 2
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 3
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 4
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 5
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 6
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 7
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 8
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 9
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 10
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 11
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 12
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 13
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 14
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 15
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 16
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 17
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 18
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 19
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 20
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 21
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 22
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 23
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 24
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 25
+    },
+    {
+     "id": "enchanted_golden_apple",
+     "c": 64,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "Gapple Shulker",
+   "page": "6",
+   "color": "yellow",
+   "price": 1.0,
+   "lore": [
+    "27 slots of golden apple"
+   ],
+   "slots": [
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 0
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 1
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 2
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 3
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 4
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 5
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 6
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 7
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 8
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 9
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 10
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 11
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 12
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 13
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 14
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 15
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 16
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 17
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 18
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 19
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 20
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 21
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 22
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 23
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 24
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 25
+    },
+    {
+     "id": "golden_apple",
+     "c": 64,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "End Crystal Shulker",
+   "page": "6",
+   "color": "magenta",
+   "price": 1.0,
+   "lore": [
+    "27 slots of end crystal"
+   ],
+   "slots": [
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 0
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 1
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 2
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 3
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 4
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 5
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 6
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 7
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 8
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 9
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 10
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 11
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 12
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 13
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 14
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 15
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 16
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 17
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 18
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 19
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 20
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 21
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 22
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 23
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 24
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 25
+    },
+    {
+     "id": "end_crystal",
+     "c": 64,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "Obsidian Shulker",
+   "page": "6",
+   "color": "black",
+   "price": 1.0,
+   "lore": [
+    "27 slots of obsidian"
+   ],
+   "slots": [
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 0
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 1
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 2
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 3
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 4
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 5
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 6
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 7
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 8
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 9
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 10
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 11
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 12
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 13
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 14
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 15
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 16
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 17
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 18
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 19
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 20
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 21
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 22
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 23
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 24
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 25
+    },
+    {
+     "id": "obsidian",
+     "c": 64,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "XP Bottle Shulker",
+   "page": "6",
+   "color": "lime",
+   "price": 1.0,
+   "lore": [
+    "27 slots of experience bottle"
+   ],
+   "slots": [
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 0
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 1
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 2
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 3
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 4
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 5
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 6
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 7
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 8
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 9
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 10
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 11
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 12
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 13
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 14
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 15
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 16
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 17
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 18
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 19
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 20
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 21
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 22
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 23
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 24
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 25
+    },
+    {
+     "id": "experience_bottle",
+     "c": 64,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "Ender Pearl Shulker",
+   "page": "6",
+   "color": "cyan",
+   "price": 1.0,
+   "lore": [
+    "27 slots of ender pearl"
+   ],
+   "slots": [
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 0
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 1
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 2
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 3
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 4
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 5
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 6
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 7
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 8
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 9
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 10
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 11
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 12
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 13
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 14
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 15
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 16
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 17
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 18
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 19
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 20
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 21
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 22
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 23
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 24
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 25
+    },
+    {
+     "id": "ender_pearl",
+     "c": 16,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "Rocket Shulker",
+   "page": "6",
+   "color": "red",
+   "price": 1.0,
+   "lore": [
+    "27 slots of firework rocket"
+   ],
+   "slots": [
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 0
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 1
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 2
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 3
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 4
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 5
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 6
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 7
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 8
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 9
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 10
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 11
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 12
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 13
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 14
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 15
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 16
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 17
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 18
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 19
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 20
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 21
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 22
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 23
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 24
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 25
+    },
+    {
+     "id": "firework_rocket",
+     "c": 64,
+     "flight": 3,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "Netherite Block Shulker",
+   "page": "6",
+   "color": "gray",
+   "price": 1.0,
+   "lore": [
+    "27 slots of netherite block"
+   ],
+   "slots": [
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 0
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 1
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 2
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 3
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 4
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 5
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 6
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 7
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 8
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 9
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 10
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 11
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 12
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 13
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 14
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 15
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 16
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 17
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 18
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 19
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 20
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 21
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 22
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 23
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 24
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 25
+    },
+    {
+     "id": "netherite_block",
+     "c": 64,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "Beacon Shulker",
+   "page": "6",
+   "color": "light_blue",
+   "price": 1.0,
+   "lore": [
+    "27 slots of beacon"
+   ],
+   "slots": [
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 0
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 1
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 2
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 3
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 4
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 5
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 6
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 7
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 8
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 9
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 10
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 11
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 12
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 13
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 14
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 15
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 16
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 17
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 18
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 19
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 20
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 21
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 22
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 23
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 24
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 25
+    },
+    {
+     "id": "beacon",
+     "c": 64,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "Golden Carrot Shulker",
+   "page": "6",
+   "color": "orange",
+   "price": 1.0,
+   "lore": [
+    "27 slots of golden carrot"
+   ],
+   "slots": [
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 0
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 1
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 2
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 3
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 4
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 5
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 6
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 7
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 8
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 9
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 10
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 11
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 12
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 13
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 14
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 15
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 16
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 17
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 18
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 19
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 20
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 21
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 22
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 23
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 24
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 25
+    },
+    {
+     "id": "golden_carrot",
+     "c": 64,
+     "s": 26
+    }
+   ]
+  },
+  {
+   "name": "Sand Shulker",
+   "page": "6",
+   "color": "yellow",
+   "price": 1.0,
+   "lore": [
+    "27 slots of sand"
+   ],
+   "slots": [
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 0
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 1
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 2
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 3
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 4
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 5
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 6
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 7
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 8
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 9
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 10
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 11
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 12
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 13
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 14
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 15
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 16
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 17
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 18
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 19
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 20
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 21
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 22
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 23
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 24
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 25
+    },
+    {
+     "id": "sand",
+     "c": 64,
+     "s": 26
+    }
+   ]
   }
  ]
 }

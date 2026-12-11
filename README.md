@@ -49,8 +49,8 @@ a different item than it was made for. Unknown/hidden idx = rejected.
 
 ## What's for sale (`catalog/shop.json`)
 
-- **prices**: plain material kits 0.01-0.07, PvP kits ~0.20-0.50. imported kit prices also live in
-  `catalog/kits.json`. `default_price` (1.00) is only for brand new items, so unpriced ones stick out.
+- **prices**: players see dollars; in shop.json 1 = $1,000. computed from contents by `tools/import/prices.py`
+  (build catalog, run it, build again). dubs + echest setups come from `tools/import/bundles.py`.
 - **`filters`**: `only_shulkers` sells shulker boxes only, `no_illegal` blocks anything that can't
   exist in survival AND matters: admin blocks (command blocks, barriers, spawners, bedrock...), spawn
   eggs, attribute modifiers, enchants over the vanilla max, potion amplifier > 4, unstackables stacked

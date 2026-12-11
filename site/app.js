@@ -14,12 +14,11 @@ let R = null;            // rules
 const BY = new Map();    // idx -> item (exclusives too, they're just not listed)
 const state = { cat: 'all', q: '', sort: 'rec', cart: new Map(), mode: 'random' };
 // category order on the site; anything not listed goes after
-const ORDER = ['loot', '4', '5', '6', '7', '3'];
+const ORDER = ['loot', 'sets', '4', '5', '6', '7', '3'];
 const rank = (pg) => (ORDER.indexOf(pg) + 1) || 99;
 const img = (dir, name) => `${dir}/${name}.png?v=${CAT.v}`;
 
 // ------------------------------------------------------------------ money (integer centitokens)
-const tk = (ct) => `${Math.floor(ct / 100)}.${String(ct % 100).padStart(2, '0')}`;
 const money = (ct) => '$' + (ct * (R.token_money / 100)).toLocaleString('en-US');
 
 /** same math, same operation order as Rules.deliveryFeeCt() in the plugin. change both or neither */
@@ -79,6 +78,7 @@ const slotHTML = (id, count, ench) =>
 
 /** the card / tile picture: contents grid if it's a container, else the item big */
 function pictureHTML(it, cls = 'pic') {
+  if (it.parts) return pictureHTML(BY.get(it.parts[0][0]), cls);
   if (it.lb) return `<div class="${cls} lootpic" style="--lc:${esc(it.n[0][1] || '#55ffff')}">${iconHTML('chest', true)}
     <span class="lootn">${it.r || 1} random stack${(it.r || 1) > 1 ? 's' : ''}</span></div>`;
   if (it.in) return `<div class="${cls}"><img src="${img('thumbs', it.i)}" alt="" loading="lazy"
@@ -97,6 +97,7 @@ async function boot() {
     return;
   }
   R = CAT.rules;
+  await loadBundles();
   CAT.items.forEach((it, n) => {
     BY.set(it.i, it);
     it._n = n;  // catalog order = "recommended"
@@ -109,12 +110,26 @@ async function boot() {
   });
   restore();
   $('#random-desc').textContent = `free, somewhere within ${R.random_radius.toLocaleString('en-US')} of 0,0`;
-  $('#region-desc').textContent = `+${tk(R.region_fee_ct)} tk, more past ${R.far_threshold.toLocaleString('en-US')} out`;
-  $('#foot-money').textContent = money(100);
+  $('#region-desc').textContent = `+${money(R.region_fee_ct)}, more past ${R.far_threshold.toLocaleString('en-US')} out`;
+  if ($('#foot-money')) $('#foot-money').textContent = money(100);
   $('#foot-ver').textContent = `catalog ${CAT.v}`;
   wire();
   route();
   renderCart();
+}
+
+// dubs + echest setups: site-only bundles (negative ids). adding one puts its shulkers in the cart
+async function loadBundles() {
+  let list = [];
+  try { list = await (await fetch('bundles.json', { cache: 'no-cache' })).json(); } catch { return; }
+  const real = new Map(CAT.items.map((it) => [it.i, it]));
+  const sets = list.filter((b) => b.parts.every(([i]) => real.has(i))).map((b, n) => ({
+    i: -(n + 1), pg: 'sets', id: real.get(b.parts[0][0]).id, n: [[b.name, '#ffb02e']], d: b.desc, parts: b.parts,
+    p: b.parts.reduce((a, [i, q]) => a + real.get(i).p * q, 0), count: b.parts.reduce((a, [, q]) => a + q, 0),
+  }));
+  if (!sets.length) return;
+  CAT.items.push(...sets);
+  CAT.pages.push({ id: 'sets', name: 'Dubs & Echests' });
 }
 
 // ------------------------------------------------------------------ catalog helpers
@@ -188,7 +203,7 @@ function howHTML() {
       <h2>How to order</h2>
       <ol class="steps3">
         <li><b>Pick your stuff</b><span>add kits and lootboxes to the cart. up to ${R.max_slots} slots per order, bigger carts get split for you.</span></li>
-        <li><b>Choose delivery</b><span>random is free: somewhere within ${R.random_radius.toLocaleString('en-US')} of 0,0. or pick a region for ${tk(R.region_fee_ct)} tk (+ more past ${R.far_threshold.toLocaleString('en-US')}).</span></li>
+        <li><b>Choose delivery</b><span>random is free: somewhere within ${R.random_radius.toLocaleString('en-US')} of 0,0. or pick a region for ${money(R.region_fee_ct)} (+ more past ${R.far_threshold.toLocaleString('en-US')}).</span></li>
         <li><b>Paste the command</b><span>copy it from the cart, paste it in chat, check the price it quotes and type <code>/${esc(R.command)} ok</code>. you get the coords in a dm.</span></li>
       </ol>
     </section>
@@ -236,14 +251,14 @@ function renderGrid() {
   $('#cat-n').textContent = `${list.length} item${list.length === 1 ? '' : 's'}${state.q ? ` matching "${state.q}"` : ''}`;
   g.innerHTML = list.length ? list.map((it) => {
     const q = state.cart.get(it.i) || 0;
-    const sub = it.lb ? `lootbox${it.g != null ? ` · ${esc(it.lb[it.g].t)}+ guaranteed` : ''}`
+    const sub = it.parts ? `${it.count} shulkers` : it.lb ? `lootbox${it.g != null ? ` · ${esc(it.lb[it.g].t)}+ guaranteed` : ''}`
       : it.in ? `${it.in.length} stack${it.in.length > 1 ? 's' : ''} inside` : pretty(it.id);
     return `<article class="card${q ? ' in-cart' : ''}${it.lb ? ' loot' : ''}" data-i="${it.i}" tabindex="0">
       ${pictureHTML(it)}
       <div class="card-body">
         <div class="name">${nameHTML(it)}</div>
         <div class="meta">${sub}</div>
-        <div class="buy"><span class="price">${tk(it.p)} tk</span>
+        <div class="buy"><span class="price">${money(it.p)}</span>
           <span>${q ? `<span class="qbadge">×${q}</span> ` : ''}<button class="add" data-add="${it.i}" aria-label="Add ${esc(it._name)}">+</button></span></div>
       </div>
     </article>`;
@@ -259,19 +274,22 @@ function openDetail(i) {
   d.dataset.i = i;
   const buy = it.x
     ? `<div class="d-buy excl"><b>lootbox exclusive</b><span class="hint">can't be bought on its own. only from: ${esc(it.x.join(', '))}</span></div>`
-    : `<div class="d-buy"><span class="price big">${tk(it.p)} tk</span><span class="hint">${money(it.p)}</span>
-      <span class="stepper"><button data-dq="-1" aria-label="less">−</button><input id="dq" value="1" inputmode="numeric" aria-label="Quantity"><button data-dq="1" aria-label="more">+</button></span>
+    : `<div class="d-buy"><span class="price big">${money(it.p)}</span><span class="stepper"><button data-dq="-1" aria-label="less">−</button><input id="dq" value="1" inputmode="numeric" aria-label="Quantity"><button data-dq="1" aria-label="more">+</button></span>
       <button class="btn" data-dadd="${it.i}">add to cart</button></div>`;
   let html = `<div class="d-head">
     ${from != null ? `<button class="icon-btn" data-open="${from}" aria-label="Back">‹</button>` : ''}
     <div class="d-title"><h3>${nameHTML(it)}</h3>
-    <div class="meta">#${it.i} · ${it.lb ? `lootbox · ${it.s || 1} slots` : `${pretty(it.id)} · 1 slot`}</div></div>
+    <div class="meta">${it.i < 0 ? '' : `#${it.i} · `}${it.parts ? `${it.count} shulkers` : it.lb ? `lootbox · ${it.s || 1} slots` : `${pretty(it.id)} · 1 slot`}</div></div>
     <button class="icon-btn" data-close aria-label="Close">&times;</button></div><div class="d-body">`;
   if (it.in) {
     html += `<div class="shot"><img src="${img('shots', it.i)}" alt="what's inside ${esc(it._name)}"
       onerror="this.parentNode.innerHTML=window.bmGrid(${it.i})"></div>`;
   }
   html += buy;
+  if (it.parts) {
+    html += `<div><p class="lb-desc">${esc(it.d)}</p><h4>What you get</h4><ul class="prizes">${it.parts.map(([i, q]) =>
+      `<li data-open="${i}">${slotHTML(BY.get(i).id, q)}<span class="pn">${esc(BY.get(i)._name)}</span><span class="pv">${money(BY.get(i).p * q)}</span></li>`).join('')}</ul></div>`;
+  }
   if (it.lb) html += lootHTML(it);
   if (it.e) html += `<div><h4>Enchantments</h4><div class="ench">${it.e.map((e) => `<span>${esc(e)}</span>`).join('')}</div></div>`;
   if (it.in) {
@@ -323,7 +341,7 @@ function lootHTML(it) {
     const perChest = Math.min(1, 1 - Math.pow(1 - p, rolls) + extra);
     const rows = t.x.map((x) => {
       const target = x.i != null && BY.has(x.i);
-      const worth = target ? `${tk(BY.get(x.i).p)} tk` : '';
+      const worth = target ? `${money(BY.get(x.i).p)}` : '';
       return `<li${target ? ` data-open="${x.i}"` : ''}>${slotHTML(x.id, x.c, x.e)}<span class="pn">${esc(x.n)}</span><span class="pv">${worth}</span></li>`;
     }).join('');
     return `<details class="tier ${RARITY[t.t] || 'r-common'}"${p < 0.02 ? ' open' : ''}>
@@ -334,7 +352,7 @@ function lootHTML(it) {
   return `<div>${it.d ? `<p class="lb-desc">${esc(it.d)}</p>` : ''}
     <p class="hint">rolled on the server when your order ships: ${rolls > 1 ? `a chest of ${rolls} stacks, each one` : 'one prize that'}
     picks a tier by the odds below, then a random prize from that tier.${it.g != null ? ` at least one stack is <b>${esc(it.lb[it.g].t)}</b> or better.` : ''}
-    you see what you got in the dm. average value ≈ ${tk(it.ev || 0)} tk.</p>
+    you see what you got in the dm. average value ≈ ${money(it.ev || 0)}.</p>
     <h4>Odds</h4>${tiers}</div>`;
 }
 
@@ -355,7 +373,7 @@ function setQty(i, q) {
 }
 
 const add = (i, n = 1) => {
-  setQty(i, (state.cart.get(i) || 0) + n);
+  for (const [id, q] of BY.get(i).parts || [[i, 1]]) setQty(id, (state.cart.get(id) || 0) + q * n);
   toast(`added ${n > 1 ? n + '× ' : ''}${BY.get(i)._name}`);
 };
 
@@ -408,7 +426,7 @@ function renderCart() {
     const pic = it.in ? `<img class="mini" src="${img('thumbs', i)}" alt="" onerror="this.outerHTML=window.bmIcon('${esc(it.id)}')">`
       : iconHTML(it.lb ? 'chest' : it.id);
     return `<div class="line">${pic}
-      <div style="min-width:0"><div class="nm">${esc(it._name)}</div><div class="sub">#${i} · ${tk(it.p * q)} tk${slotsOf(i) > 1 ? ` · ${slotsOf(i) * q} slots` : ''}</div></div>
+      <div style="min-width:0"><div class="nm">${esc(it._name)}</div><div class="sub">#${i} · ${money(it.p * q)}${slotsOf(i) > 1 ? ` · ${slotsOf(i) * q} slots` : ''}</div></div>
       <span class="stepper"><button data-q="${i}" data-d="-1" aria-label="less">−</button><input data-qi="${i}" value="${q}" inputmode="numeric" aria-label="Quantity"><button data-q="${i}" data-d="1" aria-label="more">+</button></span>
     </div>`;
   }).join('') : '<p class="empty">empty. go find something that looks illegal.</p>';
@@ -422,7 +440,7 @@ function renderCart() {
   $('#region').hidden = !region;
   const rr = region ? readRegion() : {};
   const box = region && !rr.err ? rr.box : null;
-  $('#region-msg').textContent = region ? (rr.err || `fee ${tk(deliveryFee(box))} tk per order`) : '';
+  $('#region-msg').textContent = region ? (rr.err || `fee ${money(deliveryFee(box))} per order`) : '';
   $('#region-msg').classList.toggle('bad', !!(region && rr.err));
   if (region) drawMap(rr.box || null);
 
@@ -430,15 +448,15 @@ function renderCart() {
   for (const [i, q] of lines) items += BY.get(i).p * q;
   const cmds = lines.length && !(region && rr.err) ? buildCommands(lines, box) : [];
   const fee = deliveryFee(box) * Math.max(1, cmds.length);
-  $('#t-items').textContent = `${tk(items)} tk`;
-  $('#t-fee').textContent = region ? (rr.err ? '—' : `${tk(fee)} tk`) : 'free';
-  $('#t-total').innerHTML = lines.length ? `${tk(items + fee)} tk <span class="hint">${money(items + fee)}</span>` : '0.00 tk';
+  $('#t-items').textContent = `${money(items)}`;
+  $('#t-fee').textContent = region ? (rr.err ? '—' : `${money(fee)}`) : 'free';
+  $('#t-total').innerHTML = lines.length ? `${money(items + fee)}` : '$0';
   const tooSmall = lines.length && items + fee < R.min_order_ct;
 
   let ch = '';
   if (!lines.length) ch = '';
   else if (region && rr.err) ch = `<p class="hint bad">fix the region to get your command</p>`;
-  else if (tooSmall) ch = `<p class="hint bad">minimum order is ${tk(R.min_order_ct)} tk</p>`;
+  else if (tooSmall) ch = `<p class="hint bad">minimum order is ${money(R.min_order_ct)}</p>`;
   else {
     if (cmds.length > 1) {
       ch += `<p class="hint">over ${R.max_slots} slots, so that's <b>${cmds.length} orders</b>. paste + confirm each one${box ? ', region fee applies to each' : ''}.</p>`;
@@ -453,7 +471,7 @@ function renderCart() {
   const count = lines.reduce((a, [, q]) => a + q, 0);
   $('#cart-count').hidden = !count;
   $('#cart-count').textContent = count;
-  $('#cart-sum').textContent = `${tk(items + fee)} tk`;
+  $('#cart-sum').textContent = `${money(items + fee)}`;
 }
 
 function drawMap(box) {

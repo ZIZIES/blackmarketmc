@@ -44,8 +44,8 @@ record Rules(String command, long tokenMoney, long minOrderCt, int maxSlots, int
         return String.format(Locale.ROOT, "%d.%02d", ct / 100, ct % 100);
     }
 
-    /** "3.25 tk ($3,250)" */
+    /** "$3,250" */
     String fmt(long ct) {
-        return tokens(ct) + " tk ($" + String.format(Locale.ROOT, "%,d", ct * (tokenMoney / 100)) + ")";
+        return "$" + String.format(Locale.ROOT, "%,d", ct * (tokenMoney / 100));
     }
 }

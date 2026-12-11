@@ -20,13 +20,13 @@
   "rules": {
     "command": "bm",
     "token_money": 1000,
-    "min_order": 0.01,
+    "min_order": 0.1,
     "max_slots": 54,
     "max_command_len": 256,
     "random_radius": 10000,
-    "region_fee": 0.25,
+    "region_fee": 5,
     "far_threshold": 20000,
-    "far_fee_per_1000": 0.05,
+    "far_fee_per_1000": 0.5,
     "region_min_side": 64
   },
   "filters": {
@@ -47,7 +47,7 @@
     {
       "idx": 0,
       "key": "4c9dfe144f15df79",
-      "price": 7.49,
+      "price": 749.0,
       "hidden": true,
       "name": "Tesla's Modified Box v4.1.1u",
       "page": "-1",
@@ -56,7 +56,7 @@
     {
       "idx": 1,
       "key": "5de188c94ee14546",
-      "price": 1.99,
+      "price": 199.0,
       "hidden": true,
       "name": "Tesla's Potions v4.1.1u",
       "page": "-1",
@@ -65,7 +65,7 @@
     {
       "idx": 2,
       "key": "f9c4872c906ee0f5",
-      "price": 4.99,
+      "price": 499.0,
       "hidden": true,
       "name": "Tesla's Unobtainables Box v4.1.1u",
       "page": "-1",
@@ -74,7 +74,7 @@
     {
       "idx": 3,
       "key": "71ec2d3517e0dfa6",
-      "price": 9.99,
+      "price": 999.0,
       "hidden": true,
       "name": "Tesla's Forceop Kit v4.1.1u",
       "page": "-1",
@@ -83,7 +83,7 @@
     {
       "idx": 4,
       "key": "30ac3ddb03ee5a76",
-      "price": 7.49,
+      "price": 749.0,
       "hidden": true,
       "name": "Tesla's Spawners v4.1.1u",
       "page": "-1",
@@ -92,7 +92,7 @@
     {
       "idx": 5,
       "key": "476a6d92b477af4a",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": true,
       "name": "Guide Book v4.1.1u",
       "page": "-1",
@@ -101,7 +101,7 @@
     {
       "idx": 6,
       "key": "497669dda1d94603",
-      "price": 24.99,
+      "price": 2499.0,
       "hidden": true,
       "name": "Tesla's Modified Box v4.1.1",
       "page": "-1",
@@ -110,7 +110,7 @@
     {
       "idx": 7,
       "key": "bfcf628a5aae7c41",
-      "price": 14.99,
+      "price": 1499.0,
       "hidden": true,
       "name": "Tesla's Potions v4.1.1",
       "page": "-1",
@@ -119,7 +119,7 @@
     {
       "idx": 8,
       "key": "c1a24aec94d89649",
-      "price": 19.99,
+      "price": 1999.0,
       "hidden": true,
       "name": "Tesla's Unobtainables Box v4.1.1",
       "page": "-1",
@@ -128,7 +128,7 @@
     {
       "idx": 9,
       "key": "e7fb6fc54fa53a5a",
-      "price": 49.99,
+      "price": 4999.0,
       "hidden": true,
       "name": "Tesla's Forceop Kit v4.1.1",
       "page": "-1",
@@ -137,7 +137,7 @@
     {
       "idx": 10,
       "key": "65ac58bba9163a44",
-      "price": 24.99,
+      "price": 2499.0,
       "hidden": true,
       "name": "Tesla's Spawners v4.1.1",
       "page": "-1",
@@ -146,7 +146,7 @@
     {
       "idx": 11,
       "key": "2e862820acb6b3e9",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": true,
       "name": "Guide Book v4.1.1",
       "page": "-1",
@@ -155,7 +155,7 @@
     {
       "idx": 12,
       "key": "2a6d5bddb03eb244",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -164,7 +164,7 @@
     {
       "idx": 13,
       "key": "1022bb691c365e90",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -173,7 +173,7 @@
     {
       "idx": 14,
       "key": "770eb57857e9d7c3",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -182,7 +182,7 @@
     {
       "idx": 15,
       "key": "0bc9c68b48e17390",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -191,7 +191,7 @@
     {
       "idx": 16,
       "key": "b20f300d10acf525",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -200,7 +200,7 @@
     {
       "idx": 17,
       "key": "5f1cecdfd244f3a5",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -209,7 +209,7 @@
     {
       "idx": 18,
       "key": "4b6e5ec0b7997494",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -218,7 +218,7 @@
     {
       "idx": 19,
       "key": "5700f030e8dde25b",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -227,7 +227,7 @@
     {
       "idx": 20,
       "key": "8a3b38bc5d566234",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -236,7 +236,7 @@
     {
       "idx": 21,
       "key": "298fb4b513787910",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -245,7 +245,7 @@
     {
       "idx": 22,
       "key": "1b2656053fd62826",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -254,7 +254,7 @@
     {
       "idx": 23,
       "key": "bb2203d000c34229",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -263,7 +263,7 @@
     {
       "idx": 24,
       "key": "e4fa23b00f67c245",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -272,7 +272,7 @@
     {
       "idx": 25,
       "key": "a36228d59d3a91ab",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -281,7 +281,7 @@
     {
       "idx": 26,
       "key": "b172c1690b0f9090",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -290,7 +290,7 @@
     {
       "idx": 27,
       "key": "48ef63254c187d97",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -299,7 +299,7 @@
     {
       "idx": 28,
       "key": "7535123a854a315c",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -308,7 +308,7 @@
     {
       "idx": 29,
       "key": "af942cc2208887ef",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -317,7 +317,7 @@
     {
       "idx": 30,
       "key": "d875de6ba02ecfae",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -326,7 +326,7 @@
     {
       "idx": 31,
       "key": "b758f7c182207ec7",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -335,7 +335,7 @@
     {
       "idx": 32,
       "key": "1a9830f68f1e5c5d",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -344,7 +344,7 @@
     {
       "idx": 33,
       "key": "54471577db8f3bcb",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -353,7 +353,7 @@
     {
       "idx": 34,
       "key": "958b223f697a1d9c",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -362,7 +362,7 @@
     {
       "idx": 35,
       "key": "97d934deaf7f6a0f",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -371,7 +371,7 @@
     {
       "idx": 36,
       "key": "e44a582f4634e668",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -380,7 +380,7 @@
     {
       "idx": 37,
       "key": "c4676c2cf63dd5b0",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -389,7 +389,7 @@
     {
       "idx": 38,
       "key": "493dbded779e0bcb",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -398,7 +398,7 @@
     {
       "idx": 39,
       "key": "0b644965636eda9f",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "Yoshi Sword",
       "page": "1",
@@ -407,7 +407,7 @@
     {
       "idx": 40,
       "key": "f8a94845be652cb9",
-      "price": 0.79,
+      "price": 79.0,
       "hidden": false,
       "name": "a ULTIMATE BOSS SLAYER OF DOOM MK3 a",
       "page": "1",
@@ -416,7 +416,7 @@
     {
       "idx": 41,
       "key": "da27a600ca841b8c",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Cherry Blossom Tree by Eva",
       "page": "1",
@@ -425,7 +425,7 @@
     {
       "idx": 42,
       "key": "65679c0c520336f3",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Bing Chilling Pokemon Card",
       "page": "1",
@@ -434,7 +434,7 @@
     {
       "idx": 43,
       "key": "41ec43d1c8c531b4",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Actually NBT Stands for Named Binary Tag",
       "page": "1",
@@ -443,7 +443,7 @@
     {
       "idx": 44,
       "key": "7fe53807ce02b248",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Mao Zedong",
       "page": "1",
@@ -452,7 +452,7 @@
     {
       "idx": 45,
       "key": "fe5c4f5531bab153",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -461,7 +461,7 @@
     {
       "idx": 46,
       "key": "eb69ffe1705383cd",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "1",
@@ -470,7 +470,7 @@
     {
       "idx": 47,
       "key": "5f424df3dcf4c275",
-      "price": 4.99,
+      "price": 499.0,
       "hidden": false,
       "name": "The Wormhole",
       "page": "2",
@@ -479,7 +479,7 @@
     {
       "idx": 48,
       "key": "a2b4f60c1b658b23",
-      "price": 0.1,
+      "price": 10.0,
       "hidden": false,
       "name": "FunChest 2.0",
       "page": "2",
@@ -488,7 +488,7 @@
     {
       "idx": 49,
       "key": "93320c19b3734cca",
-      "price": 0.99,
+      "price": 99.0,
       "hidden": false,
       "name": "FUN Pots",
       "page": "2",
@@ -497,7 +497,7 @@
     {
       "idx": 50,
       "key": "f5d9476446bbd4d1",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "P1",
       "page": "2",
@@ -506,7 +506,7 @@
     {
       "idx": 51,
       "key": "0a14f4ba0cb26bae",
-      "price": 0.79,
+      "price": 79.0,
       "hidden": false,
       "name": "The Dealer",
       "page": "2",
@@ -515,7 +515,7 @@
     {
       "idx": 52,
       "key": "f76311e6e28823af",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "ENDCHEST",
       "page": "2",
@@ -524,7 +524,7 @@
     {
       "idx": 53,
       "key": "5164f4329c0e1e45",
-      "price": 1.49,
+      "price": 149.0,
       "hidden": false,
       "name": "FUN",
       "page": "2",
@@ -533,7 +533,7 @@
     {
       "idx": 54,
       "key": "f325fb67c3bf9cc4",
-      "price": 0.99,
+      "price": 99.0,
       "hidden": false,
       "name": "POT",
       "page": "2",
@@ -542,7 +542,7 @@
     {
       "idx": 55,
       "key": "4594650e558c3fd5",
-      "price": 1.99,
+      "price": 199.0,
       "hidden": false,
       "name": "TOTEM",
       "page": "2",
@@ -551,7 +551,7 @@
     {
       "idx": 56,
       "key": "4cbc36271a16b806",
-      "price": 1.49,
+      "price": 149.0,
       "hidden": false,
       "name": "BEDROCK",
       "page": "2",
@@ -560,7 +560,7 @@
     {
       "idx": 57,
       "key": "16fc57a3c822ca17",
-      "price": 1.49,
+      "price": 149.0,
       "hidden": false,
       "name": "AWESOME",
       "page": "2",
@@ -569,7 +569,7 @@
     {
       "idx": 58,
       "key": "6abb7d20f3b00872",
-      "price": 1.49,
+      "price": 149.0,
       "hidden": false,
       "name": "DEATH",
       "page": "2",
@@ -578,7 +578,7 @@
     {
       "idx": 59,
       "key": "3ca09a48a4a0f152",
-      "price": 1.49,
+      "price": 149.0,
       "hidden": false,
       "name": "GAURDIAN",
       "page": "2",
@@ -587,7 +587,7 @@
     {
       "idx": 60,
       "key": "6a17232b049b8e75",
-      "price": 0.79,
+      "price": 79.0,
       "hidden": false,
       "name": "Po",
       "page": "2",
@@ -596,7 +596,7 @@
     {
       "idx": 61,
       "key": "e4c71c3af38bc653",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "P2",
       "page": "2",
@@ -605,7 +605,7 @@
     {
       "idx": 62,
       "key": "12e2dbcc7aa6dcb4",
-      "price": 0.69,
+      "price": 69.0,
       "hidden": false,
       "name": "CROSSBOW",
       "page": "2",
@@ -614,7 +614,7 @@
     {
       "idx": 63,
       "key": "d72a3c229c492dee",
-      "price": 0.99,
+      "price": 99.0,
       "hidden": false,
       "name": "GODAPPLES",
       "page": "2",
@@ -623,7 +623,7 @@
     {
       "idx": 64,
       "key": "a0240bd3192d9233",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "P3",
       "page": "2",
@@ -632,7 +632,7 @@
     {
       "idx": 65,
       "key": "26796adf534cd6e6",
-      "price": 2.49,
+      "price": 249.0,
       "hidden": false,
       "name": "DRAGON",
       "page": "2",
@@ -641,7 +641,7 @@
     {
       "idx": 66,
       "key": "83c2cd112d1ea39a",
-      "price": 0.99,
+      "price": 99.0,
       "hidden": false,
       "name": "CREEPER",
       "page": "2",
@@ -650,7 +650,7 @@
     {
       "idx": 67,
       "key": "9ed8ba5ff9871e0b",
-      "price": 1.99,
+      "price": 199.0,
       "hidden": false,
       "name": "WARDEN",
       "page": "2",
@@ -659,7 +659,7 @@
     {
       "idx": 68,
       "key": "6d3d2de09aeea82b",
-      "price": 1.49,
+      "price": 149.0,
       "hidden": false,
       "name": "ENDPORTAL",
       "page": "2",
@@ -668,7 +668,7 @@
     {
       "idx": 69,
       "key": "e5b9eb1ace7572a9",
-      "price": 2.49,
+      "price": 249.0,
       "hidden": false,
       "name": "SPAWNER",
       "page": "2",
@@ -677,7 +677,7 @@
     {
       "idx": 70,
       "key": "f71c9dce0502da29",
-      "price": 0.99,
+      "price": 99.0,
       "hidden": false,
       "name": "BARRIER",
       "page": "2",
@@ -686,7 +686,7 @@
     {
       "idx": 71,
       "key": "0074caa4ab16915b",
-      "price": 2.5,
+      "price": 250.0,
       "hidden": true,
       "name": "Tesla's ForceOP Kit v3.5.2",
       "page": "3",
@@ -695,7 +695,7 @@
     {
       "idx": 72,
       "key": "731300059f6c8ccb",
-      "price": 0.99,
+      "price": 99.0,
       "hidden": false,
       "name": "THEOPSKYBLOCK",
       "page": "3",
@@ -704,7 +704,7 @@
     {
       "idx": 73,
       "key": "deff960db8f4a469",
-      "price": 0.2,
+      "price": 61.9,
       "hidden": false,
       "name": "backpack",
       "page": "3"
@@ -712,7 +712,7 @@
     {
       "idx": 74,
       "key": "c92fa64c601bb2dc",
-      "price": 2.0,
+      "price": 200.0,
       "hidden": false,
       "name": "Chest",
       "page": "3",
@@ -721,7 +721,7 @@
     {
       "idx": 75,
       "key": "ff25d165fe4e9b3e",
-      "price": 2.5,
+      "price": 250.0,
       "hidden": false,
       "name": "Chest",
       "page": "3",
@@ -730,7 +730,7 @@
     {
       "idx": 76,
       "key": "c7de5c58e40cd2a5",
-      "price": 0.07,
+      "price": 8.6,
       "hidden": false,
       "name": "Fireworks",
       "page": "3"
@@ -738,7 +738,7 @@
     {
       "idx": 77,
       "key": "1c8d91e4e04c8b4d",
-      "price": 0.05,
+      "price": 3.0,
       "hidden": false,
       "name": "Crystal Kit",
       "page": "3"
@@ -746,7 +746,7 @@
     {
       "idx": 78,
       "key": "5c2fbe3c5f6105fd",
-      "price": 2.0,
+      "price": 200.0,
       "hidden": false,
       "name": "other op shit",
       "page": "3",
@@ -755,7 +755,7 @@
     {
       "idx": 79,
       "key": "166329db0bf8e518",
-      "price": 0.99,
+      "price": 99.0,
       "hidden": false,
       "name": "pots",
       "page": "3",
@@ -764,7 +764,7 @@
     {
       "idx": 80,
       "key": "50290397bba5e05e",
-      "price": 1.5,
+      "price": 150.0,
       "hidden": false,
       "name": "Spawn Eggs",
       "page": "3",
@@ -773,7 +773,7 @@
     {
       "idx": 81,
       "key": "1174ea24ccb969ff",
-      "price": 0.01,
+      "price": 0.7,
       "hidden": false,
       "name": "❤",
       "page": "3"
@@ -781,7 +781,7 @@
     {
       "idx": 82,
       "key": "3d9768b89e3d0735",
-      "price": 2.5,
+      "price": 250.0,
       "hidden": false,
       "name": "Yet ANOTHER OP items",
       "page": "3",
@@ -790,7 +790,7 @@
     {
       "idx": 83,
       "key": "3e474476938a1c46",
-      "price": 0.99,
+      "price": 99.0,
       "hidden": false,
       "name": "NBT LOVER",
       "page": "3",
@@ -799,7 +799,7 @@
     {
       "idx": 84,
       "key": "bb3f015bf2f2a575",
-      "price": 0.74,
+      "price": 74.0,
       "hidden": false,
       "name": "ɢᴏᴅ ꜱʜᴜʟᴋᴇʀ",
       "page": "3",
@@ -808,7 +808,7 @@
     {
       "idx": 85,
       "key": "fda698ae41304128",
-      "price": 2.5,
+      "price": 250.0,
       "hidden": false,
       "name": "OP Kit",
       "page": "3",
@@ -817,7 +817,7 @@
     {
       "idx": 86,
       "key": "f4a64e904f44211e",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "Zombob Shulker",
       "page": "3",
@@ -826,7 +826,7 @@
     {
       "idx": 87,
       "key": "aa0c51807814dec5",
-      "price": 0.74,
+      "price": 74.0,
       "hidden": false,
       "name": "Command Blocks",
       "page": "3",
@@ -835,7 +835,7 @@
     {
       "idx": 88,
       "key": "964d12667284be0d",
-      "price": 0.03,
+      "price": 0.7,
       "hidden": false,
       "name": "Grief Kit",
       "page": "3"
@@ -843,7 +843,7 @@
     {
       "idx": 89,
       "key": "4090062ebb6bbe4a",
-      "price": 2.0,
+      "price": 200.0,
       "hidden": false,
       "name": "||| illegal items |||",
       "page": "3",
@@ -852,7 +852,7 @@
     {
       "idx": 90,
       "key": "ef271e261ad7e837",
-      "price": 0.49,
+      "price": 316.8,
       "hidden": false,
       "name": "Rich Kit",
       "page": "3"
@@ -860,7 +860,7 @@
     {
       "idx": 91,
       "key": "3c0d4fe4c9a2b2bb",
-      "price": 0.01,
+      "price": 0.7,
       "hidden": false,
       "name": "Redstone Kit",
       "page": "3"
@@ -868,7 +868,7 @@
     {
       "idx": 92,
       "key": "f7c8e7d775af897c",
-      "price": 0.02,
+      "price": 0.7,
       "hidden": false,
       "name": "Wood SHulker",
       "page": "3"
@@ -876,7 +876,7 @@
     {
       "idx": 93,
       "key": "ce17fb187d966938",
-      "price": 0.01,
+      "price": 1.2,
       "hidden": false,
       "name": "Others",
       "page": "3"
@@ -884,7 +884,7 @@
     {
       "idx": 94,
       "key": "706b1f3e1f7cc60d",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Bee Keeper Kit",
       "page": "4",
@@ -893,7 +893,7 @@
     {
       "idx": 95,
       "key": "4052ebfef9fae87c",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Anvil & Repair Station Box",
       "page": "4",
@@ -902,7 +902,7 @@
     {
       "idx": 96,
       "key": "f8dafbd713cabd2d",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Boat Highway Kit",
       "page": "4",
@@ -911,7 +911,7 @@
     {
       "idx": 97,
       "key": "7401bc564a06427b",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "Dragon Egg Shulker",
       "page": "4",
@@ -920,7 +920,7 @@
     {
       "idx": 98,
       "key": "f2266b0b1ea71773",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "Dragon Head Dub",
       "page": "4",
@@ -929,7 +929,7 @@
     {
       "idx": 99,
       "key": "a0710ce41a18f93e",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Music Disc Collector's Box",
       "page": "4",
@@ -938,7 +938,7 @@
     {
       "idx": 100,
       "key": "605c9a8ceddada6a",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Banner & Cape Cope Kit",
       "page": "4",
@@ -947,7 +947,7 @@
     {
       "idx": 101,
       "key": "6e23b761e270b1f2",
-      "price": 0.39,
+      "price": 39.0,
       "hidden": false,
       "name": "The Everything Kit",
       "page": "4",
@@ -956,7 +956,7 @@
     {
       "idx": 102,
       "key": "a6908ef77f1a25e3",
-      "price": 0.12,
+      "price": 12.0,
       "hidden": false,
       "name": "Totem Dub DELUXE",
       "page": "4",
@@ -965,7 +965,7 @@
     {
       "idx": 103,
       "key": "c031a38103f0db94",
-      "price": 0.12,
+      "price": 12.0,
       "hidden": false,
       "name": "Notch Apple Vault",
       "page": "4",
@@ -974,7 +974,7 @@
     {
       "idx": 104,
       "key": "d15c08da7e8de0b9",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "XP Bottle Dub",
       "page": "4",
@@ -983,7 +983,7 @@
     {
       "idx": 105,
       "key": "3c1828f81ba52f1c",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Pearl Box",
       "page": "4",
@@ -992,7 +992,7 @@
     {
       "idx": 106,
       "key": "4410bd139e290e4d",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Chorus Fruit Escape Kit",
       "page": "4",
@@ -1001,7 +1001,7 @@
     {
       "idx": 107,
       "key": "f21fd0d925c1d01c",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Golden Carrot Rations",
       "page": "4",
@@ -1010,7 +1010,7 @@
     {
       "idx": 108,
       "key": "337473056e56c3af",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Potion PvP Loadout",
       "page": "4",
@@ -1019,7 +1019,7 @@
     {
       "idx": 109,
       "key": "f0d775442a43309e",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "Crystal Dub",
       "page": "4",
@@ -1028,7 +1028,7 @@
     {
       "idx": 110,
       "key": "f86e3e3831ed5610",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Obsidian Placement Box",
       "page": "4",
@@ -1037,7 +1037,7 @@
     {
       "idx": 111,
       "key": "d24f1c69a99684d3",
-      "price": 0.12,
+      "price": 12.0,
       "hidden": false,
       "name": "Anchor Bomber Kit",
       "page": "4",
@@ -1046,7 +1046,7 @@
     {
       "idx": 112,
       "key": "c91f3c5ed6ecf83e",
-      "price": 0.1,
+      "price": 10.0,
       "hidden": false,
       "name": "Hoe Enjoyer Box",
       "page": "4",
@@ -1055,7 +1055,7 @@
     {
       "idx": 113,
       "key": "9473ac2a9b4f98cc",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "Elytra Dub Box",
       "page": "4",
@@ -1064,7 +1064,7 @@
     {
       "idx": 114,
       "key": "02bc45eca3921557",
-      "price": 0.12,
+      "price": 12.0,
       "hidden": false,
       "name": "Cursed Elytra Prank Kit",
       "page": "4",
@@ -1073,7 +1073,7 @@
     {
       "idx": 115,
       "key": "ef5e401275de719e",
-      "price": 0.25,
+      "price": 25.0,
       "hidden": false,
       "name": "Highway Traveller Kit",
       "page": "4",
@@ -1082,7 +1082,7 @@
     {
       "idx": 116,
       "key": "77c7dc43cee94684",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Rocket Refill Shulker",
       "page": "4",
@@ -1091,7 +1091,7 @@
     {
       "idx": 117,
       "key": "fa775832d644c510",
-      "price": 0.29,
+      "price": 29.0,
       "hidden": false,
       "name": "Nomad Pack",
       "page": "4",
@@ -1100,7 +1100,7 @@
     {
       "idx": 118,
       "key": "87404831178db691",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Firework Show Box",
       "page": "4",
@@ -1109,7 +1109,7 @@
     {
       "idx": 119,
       "key": "18bec4b83a453ee8",
-      "price": 0.1,
+      "price": 10.0,
       "hidden": false,
       "name": "Totem Dub",
       "page": "4",
@@ -1118,7 +1118,7 @@
     {
       "idx": 120,
       "key": "310660918c3d5a91",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Gapple Stack Shulker",
       "page": "4",
@@ -1127,7 +1127,7 @@
     {
       "idx": 121,
       "key": "aac6209de0a72cb0",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "Squire's Starter Armor",
       "page": "4",
@@ -1136,7 +1136,7 @@
     {
       "idx": 122,
       "key": "51f83d8969995f95",
-      "price": 0.35,
+      "price": 35.0,
       "hidden": false,
       "name": "Sword Dub Starter",
       "page": "4",
@@ -1145,7 +1145,7 @@
     {
       "idx": 123,
       "key": "9bb9a29893524d9e",
-      "price": 0.29,
+      "price": 29.0,
       "hidden": false,
       "name": "Axe Main Kit",
       "page": "4",
@@ -1154,7 +1154,7 @@
     {
       "idx": 124,
       "key": "394f7da6f547f99b",
-      "price": 0.25,
+      "price": 25.0,
       "hidden": false,
       "name": "Efficiency Highway Kit",
       "page": "4",
@@ -1163,7 +1163,7 @@
     {
       "idx": 125,
       "key": "501cfe2ab8f1395d",
-      "price": 0.29,
+      "price": 29.0,
       "hidden": false,
       "name": "Silk Touch Everything",
       "page": "4",
@@ -1172,7 +1172,7 @@
     {
       "idx": 126,
       "key": "28f40efd62eb4b9f",
-      "price": 0.25,
+      "price": 25.0,
       "hidden": false,
       "name": "Fortune Miner's Box",
       "page": "4",
@@ -1181,7 +1181,7 @@
     {
       "idx": 127,
       "key": "5e77417aa1dd9273",
-      "price": 0.19,
+      "price": 19.0,
       "hidden": false,
       "name": "God Bow Shulker",
       "page": "4",
@@ -1190,7 +1190,7 @@
     {
       "idx": 128,
       "key": "43cf664c553ee977",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "Crossbow Crackshot Kit",
       "page": "4",
@@ -1199,7 +1199,7 @@
     {
       "idx": 129,
       "key": "9614893ef5fead97",
-      "price": 0.19,
+      "price": 19.0,
       "hidden": false,
       "name": "Hunting Kit",
       "page": "4",
@@ -1208,7 +1208,7 @@
     {
       "idx": 130,
       "key": "c99f36f608055cbc",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "God Armor Kit",
       "page": "4",
@@ -1217,7 +1217,7 @@
     {
       "idx": 131,
       "key": "cf43af557cd83915",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "Deity's PvP Kit",
       "page": "4",
@@ -1226,7 +1226,7 @@
     {
       "idx": 132,
       "key": "3e7dd6383da31a77",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "Meta PvP Kit",
       "page": "4",
@@ -1235,7 +1235,7 @@
     {
       "idx": 133,
       "key": "d547c524eeda2807",
-      "price": 0.39,
+      "price": 39.0,
       "hidden": false,
       "name": "Blast God Set Shulker",
       "page": "4",
@@ -1244,7 +1244,7 @@
     {
       "idx": 134,
       "key": "f65a0d49f9e26dc2",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "Thorns Troll Kit",
       "page": "4",
@@ -1253,7 +1253,7 @@
     {
       "idx": 135,
       "key": "b3f7dd772d50ef23",
-      "price": 0.35,
+      "price": 35.0,
       "hidden": false,
       "name": "Feather Falling Boot Box",
       "page": "4",
@@ -1262,7 +1262,7 @@
     {
       "idx": 136,
       "key": "4efb99890afe51dd",
-      "price": 0.19,
+      "price": 19.0,
       "hidden": false,
       "name": "Armor Trims Shulker",
       "page": "4",
@@ -1271,7 +1271,7 @@
     {
       "idx": 137,
       "key": "1e96b83a19d59ba4",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Golden God Set Kit",
       "page": "4",
@@ -1280,7 +1280,7 @@
     {
       "idx": 138,
       "key": "786c185c415ee09c",
-      "price": 0.12,
+      "price": 12.0,
       "hidden": false,
       "name": "Turtle Master Box",
       "page": "4",
@@ -1289,7 +1289,7 @@
     {
       "idx": 139,
       "key": "ecb3540c1998b983",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Duper's Delight",
       "page": "4",
@@ -1298,7 +1298,7 @@
     {
       "idx": 140,
       "key": "ce7d42dd3e9c057a",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Hopper Box",
       "page": "4",
@@ -1307,7 +1307,7 @@
     {
       "idx": 141,
       "key": "677af5998c0b9f45",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Piston Feed Tape Kit",
       "page": "4",
@@ -1316,7 +1316,7 @@
     {
       "idx": 142,
       "key": "5938faafd623990f",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Auto-Sorter Superkit",
       "page": "4",
@@ -1325,7 +1325,7 @@
     {
       "idx": 143,
       "key": "6ef7e03514db6f84",
-      "price": 0.19,
+      "price": 19.0,
       "hidden": false,
       "name": "Wither Skull Cannon Kit",
       "page": "4",
@@ -1334,7 +1334,7 @@
     {
       "idx": 144,
       "key": "28cf0f7f50734199",
-      "price": 0.79,
+      "price": 79.0,
       "hidden": false,
       "name": "Ancient Debris Dub",
       "page": "4",
@@ -1343,7 +1343,7 @@
     {
       "idx": 145,
       "key": "2f459788abc998d3",
-      "price": 1.25,
+      "price": 125.0,
       "hidden": false,
       "name": "Netherite Ingot Box",
       "page": "4",
@@ -1352,7 +1352,7 @@
     {
       "idx": 146,
       "key": "d20fbad5272842c1",
-      "price": 0.79,
+      "price": 79.0,
       "hidden": false,
       "name": "Diamond Block Dub",
       "page": "4",
@@ -1361,7 +1361,7 @@
     {
       "idx": 147,
       "key": "0cfdea38cc7ec878",
-      "price": 0.19,
+      "price": 19.0,
       "hidden": false,
       "name": "Emerald Block Box",
       "page": "4",
@@ -1370,7 +1370,7 @@
     {
       "idx": 148,
       "key": "e86fcf12d21016b8",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "Gold Block Dub",
       "page": "4",
@@ -1379,7 +1379,7 @@
     {
       "idx": 149,
       "key": "f6dd95955995bc13",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Iron Block Dub",
       "page": "4",
@@ -1388,7 +1388,7 @@
     {
       "idx": 150,
       "key": "e9017b2bbf20fa25",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Lapis & Redstone Split",
       "page": "4",
@@ -1397,7 +1397,7 @@
     {
       "idx": 151,
       "key": "59189c1426e4dafd",
-      "price": 0.39,
+      "price": 39.0,
       "hidden": false,
       "name": "Amethyst Aesthetic Box",
       "page": "4",
@@ -1406,7 +1406,7 @@
     {
       "idx": 152,
       "key": "cde395118d18ceee",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Spawn Pack",
       "page": "4",
@@ -1415,7 +1415,7 @@
     {
       "idx": 153,
       "key": "6ef1d26b5727f355",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Bleekea's Survival Kit",
       "page": "4",
@@ -1424,7 +1424,7 @@
     {
       "idx": 154,
       "key": "5908b0d7647b2107",
-      "price": 0.25,
+      "price": 25.0,
       "hidden": false,
       "name": "Meta Survival Kit",
       "page": "4",
@@ -1433,7 +1433,7 @@
     {
       "idx": 155,
       "key": "c047424f171e8fa4",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Villager Trafficker Kit",
       "page": "4",
@@ -1442,7 +1442,7 @@
     {
       "idx": 156,
       "key": "3719051f8c6dee95",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Farmer's Startup Box",
       "page": "4",
@@ -1451,7 +1451,7 @@
     {
       "idx": 157,
       "key": "0e90a04f69efdc3b",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Stone Mason's Dub",
       "page": "4",
@@ -1460,7 +1460,7 @@
     {
       "idx": 158,
       "key": "c00a96519c502d6e",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Concrete Rainbow Box",
       "page": "4",
@@ -1469,7 +1469,7 @@
     {
       "idx": 159,
       "key": "4bbef7844399b314",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Wood Sampler Shulker",
       "page": "4",
@@ -1478,7 +1478,7 @@
     {
       "idx": 160,
       "key": "8f42c60ed7c452bc",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Glass Skybase Kit",
       "page": "4",
@@ -1487,7 +1487,7 @@
     {
       "idx": 161,
       "key": "62ac5d26d7c8a69b",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Nether Builder's Basalt Kit",
       "page": "4",
@@ -1496,7 +1496,7 @@
     {
       "idx": 162,
       "key": "8f8251e0f0eea6e3",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Mapart Canvas Kit",
       "page": "4",
@@ -1505,7 +1505,7 @@
     {
       "idx": 163,
       "key": "1c308ba591558d7c",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Redstone Engineer's Dub",
       "page": "4",
@@ -1514,7 +1514,7 @@
     {
       "idx": 164,
       "key": "6905d1ff5a20835b",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Stasis Chamber Kit",
       "page": "4",
@@ -1523,7 +1523,7 @@
     {
       "idx": 165,
       "key": "68b51b74a85ca5d5",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "TNT Dub",
       "page": "4",
@@ -1532,7 +1532,7 @@
     {
       "idx": 166,
       "key": "2e539d35aef1e581",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Cart Bomber Kit",
       "page": "4",
@@ -1541,7 +1541,7 @@
     {
       "idx": 167,
       "key": "103350e2dfab13bc",
-      "price": 0.39,
+      "price": 39.0,
       "hidden": false,
       "name": "Full Crystal Loadout",
       "page": "4",
@@ -1550,7 +1550,7 @@
     {
       "idx": 168,
       "key": "4b11ef82b19fa039",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Bed Bomber Kit",
       "page": "4",
@@ -1559,7 +1559,7 @@
     {
       "idx": 169,
       "key": "39b3a4887cd4846f",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Obsidian Dub",
       "page": "4",
@@ -1568,7 +1568,7 @@
     {
       "idx": 170,
       "key": "25073124de774736",
-      "price": 0.12,
+      "price": 12.0,
       "hidden": false,
       "name": "Enderchest Box",
       "page": "4",
@@ -1577,7 +1577,7 @@
     {
       "idx": 171,
       "key": "9ef71093e021091d",
-      "price": 2.99,
+      "price": 299.0,
       "hidden": false,
       "name": "Netherite Block Flex Box",
       "page": "4",
@@ -1586,7 +1586,7 @@
     {
       "idx": 172,
       "key": "6f2e4c29898d07ce",
-      "price": 2.49,
+      "price": 249.0,
       "hidden": false,
       "name": "Beacon Box",
       "page": "4",
@@ -1595,7 +1595,7 @@
     {
       "idx": 173,
       "key": "7b5d9490371d4751",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Shulker Box Box",
       "page": "4",
@@ -1604,7 +1604,7 @@
     {
       "idx": 174,
       "key": "a0dfab9877a49b7b",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Quartz Builder Kit",
       "page": "4",
@@ -1613,7 +1613,7 @@
     {
       "idx": 175,
       "key": "034195eaa5508d71",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Wool Rainbow Box",
       "page": "5",
@@ -1622,7 +1622,7 @@
     {
       "idx": 176,
       "key": "01fc11ca1cd94f0e",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Terracotta Rainbow",
       "page": "5",
@@ -1631,7 +1631,7 @@
     {
       "idx": 177,
       "key": "f6a9a45dbfc72875",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Glazed Rainbow",
       "page": "5",
@@ -1640,7 +1640,7 @@
     {
       "idx": 178,
       "key": "5ef46c787060dcaa",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Stained Glass Rainbow",
       "page": "5",
@@ -1649,7 +1649,7 @@
     {
       "idx": 179,
       "key": "bc06d05db921e8d0",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Candle Rainbow",
       "page": "5",
@@ -1658,7 +1658,7 @@
     {
       "idx": 180,
       "key": "955beb5ccf7b4489",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Lantern & Chain Kit",
       "page": "5",
@@ -1667,7 +1667,7 @@
     {
       "idx": 181,
       "key": "451bed016fe5033e",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Froglight Kit",
       "page": "5",
@@ -1676,7 +1676,7 @@
     {
       "idx": 182,
       "key": "8d976c62d5e25de2",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Snow & Ice Kit",
       "page": "5",
@@ -1685,7 +1685,7 @@
     {
       "idx": 183,
       "key": "9bd131912352e4c0",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Ascension Kit",
       "page": "5",
@@ -1694,7 +1694,7 @@
     {
       "idx": 184,
       "key": "8ebb242e9ef5274c",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "MLG Water Box",
       "page": "5",
@@ -1703,7 +1703,7 @@
     {
       "idx": 185,
       "key": "b37203bb48e66b51",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Lava Bucket Box",
       "page": "5",
@@ -1712,7 +1712,7 @@
     {
       "idx": 186,
       "key": "d12b32ab90b64153",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Axolotl Army Box",
       "page": "5",
@@ -1721,7 +1721,7 @@
     {
       "idx": 187,
       "key": "308da0bb533ede26",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Golem Army Kit",
       "page": "5",
@@ -1730,7 +1730,7 @@
     {
       "idx": 188,
       "key": "0731f7d374fe2922",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Horse Stable Kit",
       "page": "5",
@@ -1739,7 +1739,7 @@
     {
       "idx": 189,
       "key": "b801c89b36be806b",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Chest Boat Box",
       "page": "5",
@@ -1748,7 +1748,7 @@
     {
       "idx": 190,
       "key": "91f334bea0f94e2a",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Rail Baron Kit",
       "page": "5",
@@ -1757,7 +1757,7 @@
     {
       "idx": 191,
       "key": "32210e776eaa162e",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Happy Ghast Kit (26.x)",
       "page": "5",
@@ -1766,7 +1766,7 @@
     {
       "idx": 192,
       "key": "e48cc396177d86fb",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Navigator's Kit",
       "page": "5",
@@ -1775,7 +1775,7 @@
     {
       "idx": 193,
       "key": "ae66cc5a5fd6337a",
-      "price": 0.19,
+      "price": 19.0,
       "hidden": false,
       "name": "God Weapon Book Box",
       "page": "5",
@@ -1784,7 +1784,7 @@
     {
       "idx": 194,
       "key": "28e09ae1514f3849",
-      "price": 0.19,
+      "price": 19.0,
       "hidden": false,
       "name": "God Armor Book Box",
       "page": "5",
@@ -1793,7 +1793,7 @@
     {
       "idx": 195,
       "key": "ea46189ea0f1f468",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "God Tool Book Box",
       "page": "5",
@@ -1802,7 +1802,7 @@
     {
       "idx": 196,
       "key": "7426c8db117cc261",
-      "price": 0.07,
+      "price": 16.2,
       "hidden": false,
       "name": "Mending Book Dub",
       "page": "7"
@@ -1810,7 +1810,7 @@
     {
       "idx": 197,
       "key": "195d3f86cbcff349",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Enchanter's Library Kit",
       "page": "5",
@@ -1819,7 +1819,7 @@
     {
       "idx": 198,
       "key": "b42599b03feca8b7",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Chiseled Bookshelf Tech Kit",
       "page": "5",
@@ -1828,7 +1828,7 @@
     {
       "idx": 199,
       "key": "2e89d9c8e2686693",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Fire Res Dub",
       "page": "5",
@@ -1837,7 +1837,7 @@
     {
       "idx": 200,
       "key": "9b354ec21dccca83",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Invisibility Box",
       "page": "5",
@@ -1846,7 +1846,7 @@
     {
       "idx": 201,
       "key": "c0cd05ebd68c81b4",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Milk Bucket Box",
       "page": "5",
@@ -1855,7 +1855,7 @@
     {
       "idx": 202,
       "key": "fc2bb6f47dc6e338",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "Knockback Yeet Kit",
       "page": "5",
@@ -1864,7 +1864,7 @@
     {
       "idx": 203,
       "key": "bef2efd2a831dbb0",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Piercing Crossbow Box",
       "page": "5",
@@ -1873,7 +1873,7 @@
     {
       "idx": 204,
       "key": "fc069525c0d14db6",
-      "price": 0.29,
+      "price": 29.0,
       "hidden": false,
       "name": "Poseidon Impaling Box",
       "page": "5",
@@ -1882,7 +1882,7 @@
     {
       "idx": 205,
       "key": "b61b3ecde3432479",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Arrow Dub",
       "page": "5",
@@ -1891,7 +1891,7 @@
     {
       "idx": 206,
       "key": "73f280b8fe2b88e9",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Tipped Arrow Kit",
       "page": "5",
@@ -1900,7 +1900,7 @@
     {
       "idx": 207,
       "key": "b875e2b146e55bcd",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "Mace PvP Kit (26.x)",
       "page": "5",
@@ -1909,7 +1909,7 @@
     {
       "idx": 208,
       "key": "b14a2ab90b236196",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Angler's God Rod Kit",
       "page": "5",
@@ -1918,7 +1918,7 @@
     {
       "idx": 209,
       "key": "281462965e5f575b",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Fire Charge Box",
       "page": "5",
@@ -1927,7 +1927,7 @@
     {
       "idx": 210,
       "key": "b82ddf8796bdf24a",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Portal Ignition Kit",
       "page": "5",
@@ -1936,7 +1936,7 @@
     {
       "idx": 211,
       "key": "6122b0e807d2a9d8",
-      "price": 0.39,
+      "price": 39.0,
       "hidden": false,
       "name": "Projectile Prot God Kit",
       "page": "5",
@@ -1945,7 +1945,7 @@
     {
       "idx": 212,
       "key": "21415b49a9180209",
-      "price": 0.39,
+      "price": 39.0,
       "hidden": false,
       "name": "Fire Prot God Kit",
       "page": "5",
@@ -1954,7 +1954,7 @@
     {
       "idx": 213,
       "key": "1276a17a3414cfce",
-      "price": 0.35,
+      "price": 35.0,
       "hidden": false,
       "name": "Frost Walker Boot Box",
       "page": "5",
@@ -1963,7 +1963,7 @@
     {
       "idx": 214,
       "key": "f65578370d0343b7",
-      "price": 0.19,
+      "price": 19.0,
       "hidden": false,
       "name": "Soul Speed Boot Box",
       "page": "5",
@@ -1972,7 +1972,7 @@
     {
       "idx": 215,
       "key": "fd9754de2eee9c21",
-      "price": 0.39,
+      "price": 39.0,
       "hidden": false,
       "name": "Swift Sneak Legging Box",
       "page": "5",
@@ -1981,7 +1981,7 @@
     {
       "idx": 216,
       "key": "7d8cd8c7c70f4a14",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Chainmail Collector Kit",
       "page": "5",
@@ -1990,7 +1990,7 @@
     {
       "idx": 217,
       "key": "e88501b886ea1bf1",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "Netherite Upgrade Dub",
       "page": "5",
@@ -1999,7 +1999,7 @@
     {
       "idx": 218,
       "key": "7558bd9be50be869",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Custom Shield Wall Box",
       "page": "5",
@@ -2008,7 +2008,7 @@
     {
       "idx": 219,
       "key": "0c8d50cdc2012ce5",
-      "price": 0.29,
+      "price": 29.0,
       "hidden": false,
       "name": "Undead Slayer Sword Box",
       "page": "5",
@@ -2017,7 +2017,7 @@
     {
       "idx": 220,
       "key": "8f8b797cbbb071fb",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Sponge Dub",
       "page": "5",
@@ -2026,7 +2026,7 @@
     {
       "idx": 221,
       "key": "c6acc3130b50e65f",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Aggregate Box",
       "page": "5",
@@ -2035,7 +2035,7 @@
     {
       "idx": 222,
       "key": "904dd29310f2a420",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Cobble Dub",
       "page": "5",
@@ -2044,7 +2044,7 @@
     {
       "idx": 223,
       "key": "2608259c44567107",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Landscaper's Box",
       "page": "5",
@@ -2053,7 +2053,7 @@
     {
       "idx": 224,
       "key": "701c896681a2141a",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "End Stone Dub",
       "page": "5",
@@ -2062,7 +2062,7 @@
     {
       "idx": 225,
       "key": "6b18532bb6a8304c",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Crying Obsidian Dub",
       "page": "5",
@@ -2071,7 +2071,7 @@
     {
       "idx": 226,
       "key": "c30f9b0fd740649b",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Blue Ice Dub",
       "page": "5",
@@ -2080,7 +2080,7 @@
     {
       "idx": 227,
       "key": "b6e08532661845c2",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Bone Block Dub",
       "page": "5",
@@ -2089,7 +2089,7 @@
     {
       "idx": 228,
       "key": "140bb21d6f60c0fc",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Fuel Depot",
       "page": "5",
@@ -2098,7 +2098,7 @@
     {
       "idx": 229,
       "key": "6f7ce09e29967980",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Deepslate Palette",
       "page": "5",
@@ -2107,7 +2107,7 @@
     {
       "idx": 230,
       "key": "50246045ad745691",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Copper Palette",
       "page": "5",
@@ -2116,7 +2116,7 @@
     {
       "idx": 231,
       "key": "8921ce12a8fca38b",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Sandstone Palette",
       "page": "5",
@@ -2125,7 +2125,7 @@
     {
       "idx": 232,
       "key": "6e053ce917a6b5ae",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Prismarine Palette",
       "page": "5",
@@ -2134,7 +2134,7 @@
     {
       "idx": 233,
       "key": "ef60a678000dd189",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "End Palette",
       "page": "5",
@@ -2143,7 +2143,7 @@
     {
       "idx": 234,
       "key": "48812771f3327f19",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Nether Brick Palette",
       "page": "5",
@@ -2152,7 +2152,7 @@
     {
       "idx": 235,
       "key": "e2cadd488030235a",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Brick & Mud Palette",
       "page": "5",
@@ -2161,7 +2161,7 @@
     {
       "idx": 236,
       "key": "44b166497cfcc57d",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Igneous Palette",
       "page": "5",
@@ -2170,7 +2170,7 @@
     {
       "idx": 237,
       "key": "1d1aee8907668c9e",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Bamboo Builder Kit",
       "page": "5",
@@ -2179,7 +2179,7 @@
     {
       "idx": 238,
       "key": "02c6bebde304dd4f",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Super Smelter Kit",
       "page": "5",
@@ -2188,7 +2188,7 @@
     {
       "idx": 239,
       "key": "e837a1e17fe9a4b0",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Iron Farm Starter",
       "page": "5",
@@ -2197,7 +2197,7 @@
     {
       "idx": 240,
       "key": "30bddbd1fd8d89db",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Gold Farm Kit",
       "page": "5",
@@ -2206,7 +2206,7 @@
     {
       "idx": 241,
       "key": "d5a76bc1bf4c4bbf",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Mob Grinder Kit",
       "page": "5",
@@ -2215,7 +2215,7 @@
     {
       "idx": 242,
       "key": "61e4677f1244da08",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Sculk XP Bank Kit",
       "page": "5",
@@ -2224,7 +2224,7 @@
     {
       "idx": 243,
       "key": "2203343e17c8ee6f",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Infinite Lava Kit",
       "page": "5",
@@ -2233,7 +2233,7 @@
     {
       "idx": 244,
       "key": "47f9d43460ecbb8c",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Brewing Ingredients Box",
       "page": "5",
@@ -2242,7 +2242,7 @@
     {
       "idx": 245,
       "key": "cd72851e0f14ae86",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Brewing Lab Kit",
       "page": "5",
@@ -2251,7 +2251,7 @@
     {
       "idx": 246,
       "key": "68c46b1f3a449a77",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Street Lamp Kit",
       "page": "5",
@@ -2260,7 +2260,7 @@
     {
       "idx": 247,
       "key": "915f607e5e847cb3",
-      "price": 0.12,
+      "price": 12.0,
       "hidden": false,
       "name": "Wither Slayer Kit",
       "page": "5",
@@ -2269,7 +2269,7 @@
     {
       "idx": 248,
       "key": "9656597839446984",
-      "price": 0.12,
+      "price": 12.0,
       "hidden": false,
       "name": "Dragon Slayer Kit",
       "page": "5",
@@ -2278,7 +2278,7 @@
     {
       "idx": 249,
       "key": "75a8419f30eb1d80",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Monument Raider Kit",
       "page": "5",
@@ -2287,7 +2287,7 @@
     {
       "idx": 250,
       "key": "ce57f6432bbc92c4",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Deep Dark Creep Kit",
       "page": "5",
@@ -2296,7 +2296,7 @@
     {
       "idx": 251,
       "key": "2e13a2186604a612",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Ender Eye Box",
       "page": "5",
@@ -2305,7 +2305,7 @@
     {
       "idx": 252,
       "key": "096877af67aa6318",
-      "price": 0.39,
+      "price": 39.0,
       "hidden": false,
       "name": "Shulker Shell Box",
       "page": "5",
@@ -2314,7 +2314,7 @@
     {
       "idx": 253,
       "key": "e219ab96d3340df3",
-      "price": 0.15,
+      "price": 15.0,
       "hidden": false,
       "name": "Echo & Recovery Box",
       "page": "5",
@@ -2323,7 +2323,7 @@
     {
       "idx": 254,
       "key": "f18b4e2868032807",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Conduit Kit",
       "page": "5",
@@ -2332,7 +2332,7 @@
     {
       "idx": 255,
       "key": "425b56b140af5443",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Mob Head Collection",
       "page": "5",
@@ -2341,7 +2341,7 @@
     {
       "idx": 256,
       "key": "268f57e4a62f16d0",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Wolf Pack Kit",
       "page": "6",
@@ -2350,7 +2350,7 @@
     {
       "idx": 257,
       "key": "44a1c321b9802ad9",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Firework Star Crate",
       "page": "6",
@@ -2359,7 +2359,7 @@
     {
       "idx": 258,
       "key": "317a4f1186256908",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Dragon Breath Box",
       "page": "6",
@@ -2368,7 +2368,7 @@
     {
       "idx": 259,
       "key": "ffd16ea10060c703",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Lingering Harming Box",
       "page": "6",
@@ -2377,7 +2377,7 @@
     {
       "idx": 260,
       "key": "e3cac93406531bcd",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Slow Fall Box",
       "page": "6",
@@ -2386,7 +2386,7 @@
     {
       "idx": 261,
       "key": "48d1da85bdfbd934",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Night Vision Dub",
       "page": "6",
@@ -2395,7 +2395,7 @@
     {
       "idx": 262,
       "key": "8e7fb8d385944c2b",
-      "price": 0.29,
+      "price": 29.0,
       "hidden": false,
       "name": "Nether Star Vault",
       "page": "6",
@@ -2404,7 +2404,7 @@
     {
       "idx": 263,
       "key": "60090c80b7d3f92d",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Pale Garden Kit (26.x)",
       "page": "6",
@@ -2413,7 +2413,7 @@
     {
       "idx": 264,
       "key": "b1214110a6c07cf7",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Charity Drop Kit",
       "page": "6",
@@ -2422,7 +2422,7 @@
     {
       "idx": 265,
       "key": "c5da7a080e6b3a18",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Dye Cabinet",
       "page": "6",
@@ -2431,7 +2431,7 @@
     {
       "idx": 266,
       "key": "a3ec70354c4b54b9",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Clay Pit Box",
       "page": "6",
@@ -2440,7 +2440,7 @@
     {
       "idx": 267,
       "key": "8cf8e326a95782dd",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Bookshelf Dub",
       "page": "6",
@@ -2449,7 +2449,7 @@
     {
       "idx": 268,
       "key": "753f52b0ff6dd405",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Cobweb Dub",
       "page": "6",
@@ -2458,7 +2458,7 @@
     {
       "idx": 269,
       "key": "4011a0f12792bdc0",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Soul Fire Kit",
       "page": "6",
@@ -2467,7 +2467,7 @@
     {
       "idx": 270,
       "key": "b9b98b21112a97b5",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Glowstone Dub",
       "page": "6",
@@ -2476,7 +2476,7 @@
     {
       "idx": 271,
       "key": "cd4e5ab0b9d98be1",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Nether Terraform Kit",
       "page": "6",
@@ -2485,7 +2485,7 @@
     {
       "idx": 272,
       "key": "8f8eb4e6c4c96b5d",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Wither Rose Dub",
       "page": "6",
@@ -2494,7 +2494,7 @@
     {
       "idx": 273,
       "key": "9266a2d93d17465c",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Raw Metal Vault",
       "page": "6",
@@ -2503,7 +2503,7 @@
     {
       "idx": 274,
       "key": "0ac302a6869ff200",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Carpenter's Door Kit",
       "page": "6",
@@ -2512,7 +2512,7 @@
     {
       "idx": 275,
       "key": "4084b337130a8dc6",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Trapdoor Rainbow",
       "page": "6",
@@ -2521,7 +2521,7 @@
     {
       "idx": 276,
       "key": "7cd94396ef99f13a",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Fence & Wall Kit",
       "page": "6",
@@ -2530,7 +2530,7 @@
     {
       "idx": 277,
       "key": "02f63dec5946a777",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Window Kit",
       "page": "6",
@@ -2539,7 +2539,7 @@
     {
       "idx": 278,
       "key": "949428e1ca3a4f15",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Carpet Rainbow",
       "page": "6",
@@ -2548,7 +2548,7 @@
     {
       "idx": 279,
       "key": "62db79088bc78614",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Smooth Stone Kit",
       "page": "6",
@@ -2557,7 +2557,7 @@
     {
       "idx": 280,
       "key": "1e40f8b3bc3e9ba5",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Calcite & Tuff Kit",
       "page": "6",
@@ -2566,7 +2566,7 @@
     {
       "idx": 281,
       "key": "657300b36910e77a",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Nether Wood Kit",
       "page": "6",
@@ -2575,7 +2575,7 @@
     {
       "idx": 282,
       "key": "65fa68031474ec0f",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Mangrove & Roots Kit",
       "page": "6",
@@ -2584,7 +2584,7 @@
     {
       "idx": 283,
       "key": "151449c267a64824",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Painting Gallery Box",
       "page": "6",
@@ -2593,7 +2593,7 @@
     {
       "idx": 284,
       "key": "21b09f0d4e060127",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Armor Stand Display Kit",
       "page": "6",
@@ -2602,7 +2602,7 @@
     {
       "idx": 285,
       "key": "e2cce3e9d1aa4be1",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Archaeology Pot Kit",
       "page": "6",
@@ -2611,7 +2611,7 @@
     {
       "idx": 286,
       "key": "e9d4e8b74c2f8f9e",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Sign & Graffiti Kit",
       "page": "6",
@@ -2620,7 +2620,7 @@
     {
       "idx": 287,
       "key": "8e268a7f678e12e5",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Banner Pattern Collection",
       "page": "6",
@@ -2629,7 +2629,7 @@
     {
       "idx": 288,
       "key": "e04f15f7291cc70a",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Goat Horn Collection",
       "page": "6",
@@ -2638,7 +2638,7 @@
     {
       "idx": 289,
       "key": "42a6215008fd7f60",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Book & Quill Crate",
       "page": "6",
@@ -2647,7 +2647,7 @@
     {
       "idx": 290,
       "key": "9de8c079187dfbeb",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Jack o'Lantern Box",
       "page": "6",
@@ -2656,7 +2656,7 @@
     {
       "idx": 291,
       "key": "4666195d78c50d41",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Bed Rainbow",
       "page": "6",
@@ -2665,7 +2665,7 @@
     {
       "idx": 292,
       "key": "9390be114e36768a",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Flower Shop Box",
       "page": "6",
@@ -2674,7 +2674,7 @@
     {
       "idx": 293,
       "key": "ebeb4e7199408770",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Sapling Arboretum",
       "page": "6",
@@ -2683,7 +2683,7 @@
     {
       "idx": 294,
       "key": "e945696fc14ae8f6",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Coral Reef Kit",
       "page": "6",
@@ -2692,7 +2692,7 @@
     {
       "idx": 295,
       "key": "bbd3f709907d5873",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Mushroom & Fungus Kit",
       "page": "6",
@@ -2701,7 +2701,7 @@
     {
       "idx": 296,
       "key": "3b74c04ec85573b4",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Moss & Lush Kit",
       "page": "6",
@@ -2710,7 +2710,7 @@
     {
       "idx": 297,
       "key": "ccac86bb77905294",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Hedge Kit",
       "page": "6",
@@ -2719,7 +2719,7 @@
     {
       "idx": 298,
       "key": "ea58e6efbe2e7cab",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Cherry Grove Kit",
       "page": "6",
@@ -2728,7 +2728,7 @@
     {
       "idx": 299,
       "key": "7ee8ff482d0c03d3",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Chorus Flower Kit",
       "page": "6",
@@ -2737,7 +2737,7 @@
     {
       "idx": 300,
       "key": "2b84e6166fabf1bd",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Sniffer Seed Vault",
       "page": "6",
@@ -2746,7 +2746,7 @@
     {
       "idx": 301,
       "key": "19cab044249a9e70",
-      "price": 0.12,
+      "price": 12.0,
       "hidden": false,
       "name": "God Shovel Box",
       "page": "6",
@@ -2755,7 +2755,7 @@
     {
       "idx": 302,
       "key": "bbb7ebbd7576577f",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Branch Miner's Kit",
       "page": "6",
@@ -2764,7 +2764,7 @@
     {
       "idx": 303,
       "key": "152f83d67a2f78e2",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Roof Runner Kit",
       "page": "6",
@@ -2773,7 +2773,7 @@
     {
       "idx": 304,
       "key": "7adedc349fd41278",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Minecart Train Box",
       "page": "6",
@@ -2782,7 +2782,7 @@
     {
       "idx": 305,
       "key": "b6cbba2343db4531",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Powered Rail Dub",
       "page": "6",
@@ -2791,7 +2791,7 @@
     {
       "idx": 306,
       "key": "eae4b380295b8f05",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Name Tag Dub",
       "page": "6",
@@ -2800,7 +2800,7 @@
     {
       "idx": 307,
       "key": "6cff000cb80356cd",
-      "price": 0.05,
+      "price": 5.0,
       "hidden": false,
       "name": "Zombie Cure Kit",
       "page": "6",
@@ -2809,7 +2809,7 @@
     {
       "idx": 308,
       "key": "97ca8ac3c2e75d73",
-      "price": 0.07,
+      "price": 7.0,
       "hidden": false,
       "name": "Piglin Barter Dub",
       "page": "6",
@@ -2818,7 +2818,7 @@
     {
       "idx": 309,
       "key": "ae60726a8413abf9",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Bundle Box (26.x)",
       "page": "6",
@@ -2827,7 +2827,7 @@
     {
       "idx": 310,
       "key": "295aed741e20a098",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Gunpowder Dub",
       "page": "6",
@@ -2836,7 +2836,7 @@
     {
       "idx": 311,
       "key": "4dfc49301291739e",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Sugar Cane Dub",
       "page": "6",
@@ -2845,7 +2845,7 @@
     {
       "idx": 312,
       "key": "4a6a25e271009641",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Slimeball Dub",
       "page": "6",
@@ -2854,7 +2854,7 @@
     {
       "idx": 313,
       "key": "fd9636f279b1e2fc",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "String Dub",
       "page": "6",
@@ -2863,7 +2863,7 @@
     {
       "idx": 314,
       "key": "50b39417de5916e2",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Leather & Book Crate",
       "page": "6",
@@ -2872,7 +2872,7 @@
     {
       "idx": 315,
       "key": "5e20852bbcec66d6",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Honeycomb Crate",
       "page": "6",
@@ -2881,7 +2881,7 @@
     {
       "idx": 316,
       "key": "edb3bec8ec9bedc1",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Cactus & Bamboo Kit",
       "page": "6",
@@ -2890,7 +2890,7 @@
     {
       "idx": 317,
       "key": "5e8d1343e144a863",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Turtle Ranch Kit",
       "page": "6",
@@ -2899,7 +2899,7 @@
     {
       "idx": 318,
       "key": "93c2f720ba77606a",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Fish Tank Kit",
       "page": "6",
@@ -2908,7 +2908,7 @@
     {
       "idx": 319,
       "key": "23f0fee6f5f4ae24",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Trap Kit",
       "page": "6",
@@ -2917,7 +2917,7 @@
     {
       "idx": 320,
       "key": "c6812cac86173193",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Lava Cast Kit",
       "page": "6",
@@ -2926,7 +2926,7 @@
     {
       "idx": 321,
       "key": "d6c82a9d2a660037",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Target Practice Kit",
       "page": "6",
@@ -2935,7 +2935,7 @@
     {
       "idx": 322,
       "key": "6bc800d05984256d",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Dispenser & Dropper Box",
       "page": "6",
@@ -2944,7 +2944,7 @@
     {
       "idx": 323,
       "key": "c34a063181063fde",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Redstone Interface Kit",
       "page": "6",
@@ -2953,7 +2953,7 @@
     {
       "idx": 324,
       "key": "62a7a88937686e75",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Redstone Crafting Mats",
       "page": "6",
@@ -2962,7 +2962,7 @@
     {
       "idx": 325,
       "key": "1e55ac11ff375304",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Auto-Crafter Kit (26.x)",
       "page": "6",
@@ -2971,7 +2971,7 @@
     {
       "idx": 326,
       "key": "a826cc77da174880",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Bubble Elevator Kit",
       "page": "6",
@@ -2980,7 +2980,7 @@
     {
       "idx": 327,
       "key": "b226f954a9e3bfe8",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Hopper Cart Collection Box",
       "page": "6",
@@ -2989,7 +2989,7 @@
     {
       "idx": 328,
       "key": "d847a53eba752d44",
-      "price": 0.04,
+      "price": 4.0,
       "hidden": false,
       "name": "Base-in-a-Box",
       "page": "6",
@@ -2998,7 +2998,7 @@
     {
       "idx": 329,
       "key": "e6ac4de278851601",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Storage Room Kit",
       "page": "6",
@@ -3007,7 +3007,7 @@
     {
       "idx": 330,
       "key": "076d6fd5c8bfd4b5",
-      "price": 0.49,
+      "price": 49.0,
       "hidden": false,
       "name": "Pyramid Starter Kit",
       "page": "6",
@@ -3016,7 +3016,7 @@
     {
       "idx": 331,
       "key": "fab71fb11eab9f24",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Bakery Box",
       "page": "6",
@@ -3025,7 +3025,7 @@
     {
       "idx": 332,
       "key": "2e232c8fbe1e4426",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Food Variety Crate",
       "page": "6",
@@ -3034,7 +3034,7 @@
     {
       "idx": 333,
       "key": "91af9bacc1a1fb18",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Harvest Storage Box",
       "page": "6",
@@ -3043,7 +3043,7 @@
     {
       "idx": 334,
       "key": "ffbc528dfa2030bb",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Composter & Bone Meal Kit",
       "page": "6",
@@ -3052,7 +3052,7 @@
     {
       "idx": 335,
       "key": "c7990563ddbf641f",
-      "price": 0.03,
+      "price": 3.0,
       "hidden": false,
       "name": "Auto Melon Farm Kit",
       "page": "6",
@@ -3061,7 +3061,7 @@
     {
       "idx": 336,
       "key": "c3a90f9739e8584b",
-      "price": 0.01,
+      "price": 1.0,
       "hidden": false,
       "name": "Fletcher's Supply Box",
       "page": "6",
@@ -3070,7 +3070,7 @@
     {
       "idx": 337,
       "key": "94419ca14ac0a75b",
-      "price": 0.2,
+      "price": 122.7,
       "hidden": false,
       "name": "armor",
       "page": "7"
@@ -3078,7 +3078,7 @@
     {
       "idx": 338,
       "key": "9a402b0f25d49650",
-      "price": 0.2,
+      "price": 122.7,
       "hidden": false,
       "name": "Black Shulker Box",
       "page": "7"
@@ -3086,7 +3086,7 @@
     {
       "idx": 339,
       "key": "e0badaeefcb9e80f",
-      "price": 0.02,
+      "price": 2.0,
       "hidden": false,
       "name": "Enchanted Book",
       "page": "7",
@@ -3095,7 +3095,7 @@
     {
       "idx": 340,
       "key": "5da0129860480e57",
-      "price": 0.07,
+      "price": 16.2,
       "hidden": false,
       "name": "Pink Shulker Box",
       "page": "7"
@@ -3103,7 +3103,7 @@
     {
       "idx": 349,
       "key": "3666807478e19f45",
-      "price": 0.23,
+      "price": 45.4,
       "hidden": false,
       "name": "Neth Meta PvP Kit W Blast Boots/Leggings",
       "page": "4"
@@ -3111,7 +3111,7 @@
     {
       "idx": 350,
       "key": "8b76b2b11b27ef06",
-      "price": 0.24,
+      "price": 54.3,
       "hidden": false,
       "name": "Neth Meta PvP Kit W Blast Boots/Leggings II",
       "page": "4"
@@ -3119,7 +3119,7 @@
     {
       "idx": 351,
       "key": "31d751b2b085fbab",
-      "price": 0.31,
+      "price": 25.1,
       "hidden": false,
       "name": "Travel refill kit",
       "page": "4"
@@ -3127,7 +3127,7 @@
     {
       "idx": 352,
       "key": "5d9c576e4e3c9ceb",
-      "price": 0.25,
+      "price": 60.1,
       "hidden": false,
       "name": "Exploration Set",
       "page": "4"
@@ -3135,7 +3135,7 @@
     {
       "idx": 353,
       "key": "4e1c49f6d2e66cdb",
-      "price": 0.22,
+      "price": 121.5,
       "hidden": false,
       "name": "Netherite Meta Armor Set",
       "page": "4"
@@ -3143,7 +3143,7 @@
     {
       "idx": 354,
       "key": "0f979360cc431028",
-      "price": 0.22,
+      "price": 95.5,
       "hidden": false,
       "name": "Neth Survival Kit",
       "page": "4"
@@ -3151,7 +3151,7 @@
     {
       "idx": 355,
       "key": "d2eff5640c5eb8d5",
-      "price": 0.22,
+      "price": 63.7,
       "hidden": false,
       "name": "Netherite Survival Kit v3",
       "page": "4"
@@ -3159,7 +3159,7 @@
     {
       "idx": 356,
       "key": "16b7717c1da66a49",
-      "price": 0.14,
+      "price": 31.6,
       "hidden": false,
       "name": "Discount Kit",
       "page": "4"
@@ -3167,7 +3167,7 @@
     {
       "idx": 357,
       "key": "a8a34ded5c4d1e10",
-      "price": 0.3,
+      "price": 44.8,
       "hidden": false,
       "name": "Netherite Nether Travel Kit",
       "page": "4"
@@ -3175,7 +3175,7 @@
     {
       "idx": 358,
       "key": "03990337c9d560f0",
-      "price": 0.14,
+      "price": 34.3,
       "hidden": false,
       "name": "Spawn Kit",
       "page": "4"
@@ -3183,7 +3183,7 @@
     {
       "idx": 359,
       "key": "bddc2cad52d5d243",
-      "price": 0.14,
+      "price": 35.2,
       "hidden": false,
       "name": "Inventory Kit",
       "page": "4"
@@ -3191,7 +3191,7 @@
     {
       "idx": 360,
       "key": "54a5fd8fe501b51d",
-      "price": 0.14,
+      "price": 26.6,
       "hidden": false,
       "name": "Combat Box",
       "page": "4"
@@ -3199,7 +3199,7 @@
     {
       "idx": 361,
       "key": "c789e1237753c7bb",
-      "price": 0.14,
+      "price": 59.2,
       "hidden": false,
       "name": "Unbreakable Kit",
       "page": "4"
@@ -3207,7 +3207,7 @@
     {
       "idx": 362,
       "key": "fc37b36a586c41d5",
-      "price": 0.14,
+      "price": 35.4,
       "hidden": false,
       "name": "Budget PvP Kit",
       "page": "4"
@@ -3215,7 +3215,7 @@
     {
       "idx": 363,
       "key": "eb58e9b743e39536",
-      "price": 0.14,
+      "price": 39.0,
       "hidden": false,
       "name": "Starter PvP Kit",
       "page": "4"
@@ -3223,7 +3223,7 @@
     {
       "idx": 364,
       "key": "e8c415ce96dc2859",
-      "price": 0.14,
+      "price": 27.0,
       "hidden": false,
       "name": "Goon Squad Kit",
       "page": "4"
@@ -3231,7 +3231,7 @@
     {
       "idx": 365,
       "key": "2fc958e794c14b62",
-      "price": 0.14,
+      "price": 24.8,
       "hidden": false,
       "name": "Spawn Kit v4",
       "page": "4"
@@ -3239,7 +3239,7 @@
     {
       "idx": 366,
       "key": "c8dad3af601d8379",
-      "price": 0.14,
+      "price": 39.9,
       "hidden": false,
       "name": "Spawn Kit v2",
       "page": "4"
@@ -3247,7 +3247,7 @@
     {
       "idx": 367,
       "key": "ba8097a63552687a",
-      "price": 0.14,
+      "price": 42.5,
       "hidden": false,
       "name": "Unbreakable Kit II",
       "page": "4"
@@ -3255,7 +3255,7 @@
     {
       "idx": 368,
       "key": "b92e823d5b1ba63e",
-      "price": 0.14,
+      "price": 30.2,
       "hidden": false,
       "name": "Breakable Kit",
       "page": "4"
@@ -3263,7 +3263,7 @@
     {
       "idx": 369,
       "key": "ff804963084b381b",
-      "price": 0.14,
+      "price": 27.6,
       "hidden": false,
       "name": "Ace Kit",
       "page": "4"
@@ -3271,7 +3271,7 @@
     {
       "idx": 370,
       "key": "df1af1400c36ba19",
-      "price": 0.14,
+      "price": 34.1,
       "hidden": false,
       "name": "Fire Extinguisher Kit",
       "page": "4"
@@ -3279,7 +3279,7 @@
     {
       "idx": 371,
       "key": "0b07533777fce16c",
-      "price": 0.14,
+      "price": 32.3,
       "hidden": false,
       "name": "Hand-Me-Down Kit",
       "page": "4"
@@ -3287,7 +3287,7 @@
     {
       "idx": 372,
       "key": "6102901bc3318811",
-      "price": 0.14,
+      "price": 24.8,
       "hidden": false,
       "name": "Unbreakable Kit III",
       "page": "4"
@@ -3295,7 +3295,7 @@
     {
       "idx": 373,
       "key": "d345a860c105516d",
-      "price": 0.14,
+      "price": 29.6,
       "hidden": false,
       "name": "Daily Driver Kit",
       "page": "4"
@@ -3303,7 +3303,7 @@
     {
       "idx": 374,
       "key": "f30251ac28119a44",
-      "price": 0.15,
+      "price": 57.4,
       "hidden": false,
       "name": "Digger Kit",
       "page": "4"
@@ -3311,7 +3311,7 @@
     {
       "idx": 375,
       "key": "2e4d6e155cc778cd",
-      "price": 0.16,
+      "price": 23.3,
       "hidden": false,
       "name": "Concept PvP Kit",
       "page": "4"
@@ -3319,7 +3319,7 @@
     {
       "idx": 376,
       "key": "9b9e20d547408b84",
-      "price": 0.17,
+      "price": 41.6,
       "hidden": false,
       "name": "Armor Kit",
       "page": "4"
@@ -3327,7 +3327,7 @@
     {
       "idx": 377,
       "key": "f2553c1bd0307b1c",
-      "price": 0.17,
+      "price": 82.3,
       "hidden": false,
       "name": "PvP/Survival Kit",
       "page": "4"
@@ -3335,7 +3335,7 @@
     {
       "idx": 378,
       "key": "7f0f58ec440920e3",
-      "price": 0.2,
+      "price": 67.1,
       "hidden": false,
       "name": "Travel Kit",
       "page": "4"
@@ -3343,7 +3343,7 @@
     {
       "idx": 379,
       "key": "d2c53363d4ef9912",
-      "price": 0.2,
+      "price": 37.5,
       "hidden": false,
       "name": "Dia Armor kit",
       "page": "4"
@@ -3351,7 +3351,7 @@
     {
       "idx": 380,
       "key": "4949a82fd7cfeb63",
-      "price": 0.2,
+      "price": 25.6,
       "hidden": false,
       "name": "Regear Kit",
       "page": "4"
@@ -3359,7 +3359,7 @@
     {
       "idx": 381,
       "key": "e511321109edb2e2",
-      "price": 0.2,
+      "price": 26.4,
       "hidden": false,
       "name": "Regear Kit V3",
       "page": "4"
@@ -3367,7 +3367,7 @@
     {
       "idx": 382,
       "key": "64b01a96d8968095",
-      "price": 0.22,
+      "price": 27.4,
       "hidden": false,
       "name": "Regear Kit V2",
       "page": "4"
@@ -3375,7 +3375,7 @@
     {
       "idx": 383,
       "key": "490a172326bc33f1",
-      "price": 0.22,
+      "price": 26.4,
       "hidden": false,
       "name": "Lurker Kit",
       "page": "4"
@@ -3383,7 +3383,7 @@
     {
       "idx": 384,
       "key": "8ae519b12354a90c",
-      "price": 0.22,
+      "price": 95.5,
       "hidden": false,
       "name": "Netherite Survival Kit R",
       "page": "4"
@@ -3391,7 +3391,7 @@
     {
       "idx": 385,
       "key": "23690c7310132a9f",
-      "price": 0.23,
+      "price": 80.6,
       "hidden": false,
       "name": "Neth Survival Kit II",
       "page": "4"
@@ -3399,7 +3399,7 @@
     {
       "idx": 386,
       "key": "cf04f016627ad642",
-      "price": 0.24,
+      "price": 46.9,
       "hidden": false,
       "name": "Netherite PvP Kit",
       "page": "4"
@@ -3407,7 +3407,7 @@
     {
       "idx": 387,
       "key": "04f08b7b4624bd91",
-      "price": 0.25,
+      "price": 55.5,
       "hidden": false,
       "name": "Crystal Kit",
       "page": "4"
@@ -3415,7 +3415,7 @@
     {
       "idx": 388,
       "key": "fd5a294d132780ba",
-      "price": 0.27,
+      "price": 54.9,
       "hidden": false,
       "name": "Netherite Trimmed Survival Kit v3",
       "page": "4"
@@ -3423,7 +3423,7 @@
     {
       "idx": 389,
       "key": "488c3e7ab1290eb7",
-      "price": 0.27,
+      "price": 54.3,
       "hidden": false,
       "name": "Neth Meta PvP Kit W Blast Boots/Leggings (Trimmed)",
       "page": "4"
@@ -3431,7 +3431,7 @@
     {
       "idx": 390,
       "key": "0c654bd1914db1ba",
-      "price": 0.28,
+      "price": 19.6,
       "hidden": false,
       "name": "Grab Bag Kit",
       "page": "4"
@@ -3439,7 +3439,7 @@
     {
       "idx": 391,
       "key": "ea53f360da6b7acd",
-      "price": 0.28,
+      "price": 74.8,
       "hidden": false,
       "name": "Random Kit",
       "page": "4"
@@ -3447,7 +3447,7 @@
     {
       "idx": 392,
       "key": "d8cc715fa1e1a1fe",
-      "price": 0.28,
+      "price": 48.9,
       "hidden": false,
       "name": "Survival Kit 23",
       "page": "4"
@@ -3455,7 +3455,7 @@
     {
       "idx": 393,
       "key": "24e7700b0280a5a1",
-      "price": 0.28,
+      "price": 2.2,
       "hidden": false,
       "name": "Arrow Kit",
       "page": "4"
@@ -3463,7 +3463,7 @@
     {
       "idx": 394,
       "key": "3f096d9655d0ae37",
-      "price": 0.28,
+      "price": 70.6,
       "hidden": false,
       "name": "Survival Kit 2",
       "page": "4"
@@ -3471,7 +3471,7 @@
     {
       "idx": 395,
       "key": "8a420578b468134a",
-      "price": 0.28,
+      "price": 63.3,
       "hidden": false,
       "name": "Survival Kit 3",
       "page": "4"
@@ -3479,7 +3479,7 @@
     {
       "idx": 396,
       "key": "3fa4fa7dd702ef79",
-      "price": 0.28,
+      "price": 44.1,
       "hidden": false,
       "name": "PvP Kit V2",
       "page": "4"
@@ -3487,7 +3487,7 @@
     {
       "idx": 397,
       "key": "d65d4a35720181cb",
-      "price": 0.29,
+      "price": 65.1,
       "hidden": false,
       "name": "Raidmaster Kit",
       "page": "4"
@@ -3495,7 +3495,7 @@
     {
       "idx": 398,
       "key": "d17dfc800d86e51f",
-      "price": 0.31,
+      "price": 48.7,
       "hidden": false,
       "name": "Voidwalker Kit",
       "page": "4"
@@ -3503,7 +3503,7 @@
     {
       "idx": 399,
       "key": "f226eec2d0b40296",
-      "price": 0.34,
+      "price": 17.1,
       "hidden": false,
       "name": "Combat Essentials",
       "page": "4"
@@ -3511,7 +3511,7 @@
     {
       "idx": 400,
       "key": "ecfd9f5e244c9be7",
-      "price": 0.34,
+      "price": 95.5,
       "hidden": false,
       "name": "Trimmed Survival Kit",
       "page": "4"
@@ -3519,7 +3519,7 @@
     {
       "idx": 401,
       "key": "a99f338650bd10c6",
-      "price": 0.34,
+      "price": 64.5,
       "hidden": false,
       "name": "Survival Kit",
       "page": "4"
@@ -3527,7 +3527,7 @@
     {
       "idx": 402,
       "key": "7d145aee4c7250b7",
-      "price": 0.4,
+      "price": 52.1,
       "hidden": false,
       "name": "Amethyst Monarch",
       "page": "4"
@@ -3535,7 +3535,7 @@
     {
       "idx": 403,
       "key": "fc6c31556f3432f6",
-      "price": 0.5,
+      "price": 125.6,
       "hidden": false,
       "name": "Netherite Armor & Elytra",
       "page": "4"
@@ -3543,7 +3543,7 @@
     {
       "idx": 404,
       "key": "750488161b8d561e",
-      "price": 0.53,
+      "price": 122.7,
       "hidden": false,
       "name": "Ultimate Netherite Kit",
       "page": "4"
@@ -3551,7 +3551,7 @@
     {
       "idx": 405,
       "key": "477cb51b3f240814",
-      "price": 0.56,
+      "price": 52.5,
       "hidden": false,
       "name": "Armor Kit Deluxe",
       "page": "4"
@@ -3559,7 +3559,7 @@
     {
       "idx": 406,
       "key": "1e79bdef58d08a59",
-      "price": 0.8,
+      "price": 16.2,
       "hidden": false,
       "name": "Baba Yaga's Wrath",
       "page": "4"
@@ -3567,7 +3567,7 @@
     {
       "idx": 407,
       "key": "611eaf8ad96af29c",
-      "price": 0.8,
+      "price": 125.6,
       "hidden": false,
       "name": "Silence Trim Collection",
       "page": "4"
@@ -3575,7 +3575,7 @@
     {
       "idx": 408,
       "key": "b192a1aae3fa39a0",
-      "price": 1.34,
+      "price": 166.0,
       "hidden": false,
       "name": "Ultimate Exclusive Kit",
       "page": "4"
@@ -3583,7 +3583,7 @@
     {
       "idx": 409,
       "key": "70aff62024965789",
-      "price": 3.36,
+      "price": 125.6,
       "hidden": false,
       "name": "Swift Sneak/Soul Speed Trimmed Armor Set",
       "page": "4"
@@ -3591,7 +3591,7 @@
     {
       "idx": 410,
       "key": "32ae308fb84b6b5a",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Sandstone",
       "page": "5"
@@ -3599,7 +3599,7 @@
     {
       "idx": 411,
       "key": "52df427ae6890c6a",
-      "price": 0.28,
+      "price": 12.4,
       "hidden": false,
       "name": "Pearl Kit",
       "page": "5"
@@ -3607,7 +3607,7 @@
     {
       "idx": 412,
       "key": "55d1978edb876f85",
-      "price": 0.31,
+      "price": 54.6,
       "hidden": false,
       "name": "Pearl Kit II",
       "page": "5"
@@ -3615,7 +3615,7 @@
     {
       "idx": 413,
       "key": "34143d6d4b6343f3",
-      "price": 0.28,
+      "price": 4.3,
       "hidden": false,
       "name": "Remodelling Kit",
       "page": "5"
@@ -3623,7 +3623,7 @@
     {
       "idx": 414,
       "key": "81da72792b55ed77",
-      "price": 0.22,
+      "price": 0.9,
       "hidden": false,
       "name": "Redstone Kit",
       "page": "5"
@@ -3631,7 +3631,7 @@
     {
       "idx": 415,
       "key": "32b2396537529252",
-      "price": 0.25,
+      "price": 0.7,
       "hidden": false,
       "name": "Light Kit",
       "page": "5"
@@ -3639,7 +3639,7 @@
     {
       "idx": 416,
       "key": "77527046d8a2d285",
-      "price": 0.2,
+      "price": 0.7,
       "hidden": false,
       "name": "Dye Kit",
       "page": "5"
@@ -3647,7 +3647,7 @@
     {
       "idx": 417,
       "key": "c94288d8afb125f8",
-      "price": 0.17,
+      "price": 0.7,
       "hidden": false,
       "name": "Mixed Stained Glass V2",
       "page": "5"
@@ -3655,7 +3655,7 @@
     {
       "idx": 418,
       "key": "b812678cc423487b",
-      "price": 0.14,
+      "price": 0.7,
       "hidden": false,
       "name": "Wool kit",
       "page": "5"
@@ -3663,7 +3663,7 @@
     {
       "idx": 419,
       "key": "f36a645d3e6af615",
-      "price": 0.2,
+      "price": 0.7,
       "hidden": false,
       "name": "Meadow Selection",
       "page": "5"
@@ -3671,7 +3671,7 @@
     {
       "idx": 420,
       "key": "5210fb6a1a9c1ace",
-      "price": 0.22,
+      "price": 0.7,
       "hidden": false,
       "name": "Mixed Wool",
       "page": "5"
@@ -3679,7 +3679,7 @@
     {
       "idx": 421,
       "key": "e68f2c77c5ec14d0",
-      "price": 0.22,
+      "price": 98.3,
       "hidden": false,
       "name": "Mixed Kit",
       "page": "5"
@@ -3687,7 +3687,7 @@
     {
       "idx": 422,
       "key": "0b5e845a287cebbb",
-      "price": 0.24,
+      "price": 0.7,
       "hidden": false,
       "name": "Flower Kit",
       "page": "5"
@@ -3695,7 +3695,7 @@
     {
       "idx": 423,
       "key": "88405f046fab0c43",
-      "price": 0.25,
+      "price": 3.5,
       "hidden": false,
       "name": "Block Box",
       "page": "5"
@@ -3703,7 +3703,7 @@
     {
       "idx": 424,
       "key": "8a4b2eaa513c144c",
-      "price": 0.25,
+      "price": 3.2,
       "hidden": false,
       "name": "Random Blocks Kit",
       "page": "5"
@@ -3711,7 +3711,7 @@
     {
       "idx": 425,
       "key": "4e3da0d72f5cb81a",
-      "price": 0.25,
+      "price": 3.4,
       "hidden": false,
       "name": "Mixed Blocks V4",
       "page": "5"
@@ -3719,7 +3719,7 @@
     {
       "idx": 426,
       "key": "4b3fb81a2bc69b32",
-      "price": 0.27,
+      "price": 0.7,
       "hidden": false,
       "name": "Mixed Concrete Powder",
       "page": "5"
@@ -3727,7 +3727,7 @@
     {
       "idx": 427,
       "key": "96ad06de5e0a6956",
-      "price": 0.28,
+      "price": 1.1,
       "hidden": false,
       "name": "Mixed Blocks V2/w Dark Oak",
       "page": "5"
@@ -3735,7 +3735,7 @@
     {
       "idx": 428,
       "key": "4e2c7deaf59d8d37",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "End Kit",
       "page": "5"
@@ -3743,7 +3743,7 @@
     {
       "idx": 429,
       "key": "5a8cd00972554627",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Mixed Glass",
       "page": "5"
@@ -3751,7 +3751,7 @@
     {
       "idx": 430,
       "key": "cc98825d69e92e7b",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Blocks of the middle ages",
       "page": "5"
@@ -3759,7 +3759,7 @@
     {
       "idx": 431,
       "key": "612268171486868a",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Redstone Kit II",
       "page": "5"
@@ -3767,7 +3767,7 @@
     {
       "idx": 432,
       "key": "ac6f0d69c9505779",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Wool + Concrete",
       "page": "5"
@@ -3775,7 +3775,7 @@
     {
       "idx": 433,
       "key": "5875c2f23c599f3d",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Wood Kit",
       "page": "5"
@@ -3783,7 +3783,7 @@
     {
       "idx": 434,
       "key": "8c01557f3ff020d1",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Cobble Kit",
       "page": "5"
@@ -3791,7 +3791,7 @@
     {
       "idx": 435,
       "key": "eeb82342f340761d",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Mixed Terracotta Kit",
       "page": "5"
@@ -3799,7 +3799,7 @@
     {
       "idx": 436,
       "key": "ffcae03f022c412e",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Terrain Kit II",
       "page": "5"
@@ -3807,7 +3807,7 @@
     {
       "idx": 437,
       "key": "569be632d2fc9390",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Dye Kit II",
       "page": "5"
@@ -3815,7 +3815,7 @@
     {
       "idx": 438,
       "key": "24bddd7c4c65417c",
-      "price": 0.28,
+      "price": 8.3,
       "hidden": false,
       "name": "Cash Box",
       "page": "5"
@@ -3823,7 +3823,7 @@
     {
       "idx": 439,
       "key": "d034a325d7894263",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Diorite",
       "page": "5"
@@ -3831,7 +3831,7 @@
     {
       "idx": 440,
       "key": "a9eb679bc2b358f3",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Tuff",
       "page": "5"
@@ -3839,7 +3839,7 @@
     {
       "idx": 441,
       "key": "415d856cbea8748b",
-      "price": 0.28,
+      "price": 0.7,
       "hidden": false,
       "name": "Nether Gold Ore",
       "page": "5"
@@ -3847,7 +3847,7 @@
     {
       "idx": 442,
       "key": "7ed28c269e50cacc",
-      "price": 0.34,
+      "price": 0.7,
       "hidden": false,
       "name": "Plant Kit",
       "page": "5"
@@ -3855,7 +3855,7 @@
     {
       "idx": 443,
       "key": "58705ce6b1a9672f",
-      "price": 0.34,
+      "price": 15.9,
       "hidden": false,
       "name": "Ore Kit",
       "page": "5"
@@ -3863,7 +3863,7 @@
     {
       "idx": 444,
       "key": "430b4a3bb9554dac",
-      "price": 0.36,
+      "price": 461.0,
       "hidden": false,
       "name": "Shulker Box Kit",
       "page": "5"
@@ -3871,7 +3871,7 @@
     {
       "idx": 445,
       "key": "54ab11ec8bc94357",
-      "price": 0.4,
+      "price": 0.7,
       "hidden": false,
       "name": "Olympus Kit",
       "page": "5"
@@ -3879,7 +3879,7 @@
     {
       "idx": 446,
       "key": "74fff912d29068eb",
-      "price": 0.08,
+      "price": 13.2,
       "hidden": false,
       "name": "Travel refill kit V2",
       "page": "6"
@@ -3887,7 +3887,7 @@
     {
       "idx": 447,
       "key": "34e6a58b16ee6393",
-      "price": 0.17,
+      "price": 0.7,
       "hidden": false,
       "name": "Brewing Kit",
       "page": "6"
@@ -3895,7 +3895,7 @@
     {
       "idx": 448,
       "key": "3f93a99e2384dff7",
-      "price": 0.22,
+      "price": 5.5,
       "hidden": false,
       "name": "Donkey Dupe Kit",
       "page": "6"
@@ -3903,7 +3903,7 @@
     {
       "idx": 449,
       "key": "dd8da6f0ec25995e",
-      "price": 0.26,
+      "price": 21.0,
       "hidden": false,
       "name": "Travel Kit II",
       "page": "6"
@@ -3911,7 +3911,7 @@
     {
       "idx": 450,
       "key": "3583f383053f54a9",
-      "price": 0.34,
+      "price": 36.5,
       "hidden": false,
       "name": "Grief kit",
       "page": "6"
@@ -3919,7 +3919,7 @@
     {
       "idx": 451,
       "key": "d4797b2d91d5a3f9",
-      "price": 0.38,
+      "price": 22.4,
       "hidden": false,
       "name": "Elytra Kit",
       "page": "6"
@@ -3927,16 +3927,120 @@
     {
       "idx": 452,
       "key": "340f1eddf0e6231c",
-      "price": 0.5,
+      "price": 42.5,
       "hidden": false,
       "name": "Workshop Kit",
+      "page": "6"
+    },
+    {
+      "idx": 457,
+      "key": "c5a51521bf969d49",
+      "price": 50.0,
+      "hidden": false,
+      "name": "Elytra Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 458,
+      "key": "f9eab3d685c5d72a",
+      "price": 24.3,
+      "hidden": false,
+      "name": "Totem Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 459,
+      "key": "56bd2a924d6b40bf",
+      "price": 259.2,
+      "hidden": false,
+      "name": "God Apple Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 460,
+      "key": "0e736487626a79d1",
+      "price": 20.7,
+      "hidden": false,
+      "name": "Gapple Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 461,
+      "key": "4162c5d4b0809fe7",
+      "price": 34.6,
+      "hidden": false,
+      "name": "End Crystal Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 462,
+      "key": "01ed3ccb65b7fef0",
+      "price": 6.9,
+      "hidden": false,
+      "name": "Obsidian Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 463,
+      "key": "0a5fd431d6f31a91",
+      "price": 13.8,
+      "hidden": false,
+      "name": "XP Bottle Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 464,
+      "key": "b0bcf2fbca14d1b0",
+      "price": 10.8,
+      "hidden": false,
+      "name": "Ender Pearl Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 465,
+      "key": "348303e2214201a0",
+      "price": 8.6,
+      "hidden": false,
+      "name": "Rocket Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 466,
+      "key": "5dbbf37f03f1669d",
+      "price": 1555.2,
+      "hidden": false,
+      "name": "Netherite Block Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 467,
+      "key": "8933b1078024b618",
+      "price": 1209.6,
+      "hidden": false,
+      "name": "Beacon Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 468,
+      "key": "f4a46933c6bb773f",
+      "price": 3.5,
+      "hidden": false,
+      "name": "Golden Carrot Shulker",
+      "page": "6"
+    },
+    {
+      "idx": 469,
+      "key": "facf2130524032ef",
+      "price": 0.7,
+      "hidden": false,
+      "name": "Sand Shulker",
       "page": "6"
     }
   ],
   "lootboxes": [
     {
       "name": "Mystery Chest",
-      "price": 0.02,
+      "price": 2,
       "color": "#55FFFF",
       "description": "a whole chest of 27 random stacks. mostly junk, some pvp stuff, and once in a blue moon a full kit.",
       "rolls": 27,
@@ -3962,7 +4066,7 @@
             "minecraft:wheat_seeds 64",
             "minecraft:stick 64"
           ],
-          "worth": 0.0
+          "worth": 0
         },
         {
           "name": "useful",
@@ -3990,7 +4094,7 @@
             "minecraft:ender_chest 8",
             "minecraft:anvil 4"
           ],
-          "worth": 0.001
+          "worth": 0.1
         },
         {
           "name": "good",
@@ -4018,7 +4122,7 @@
             "minecraft:experience_bottle 64",
             "minecraft:ender_pearl 16"
           ],
-          "worth": 0.0025
+          "worth": 0.25
         },
         {
           "name": "rare",
@@ -4058,13 +4162,13 @@
             "minecraft:totem_of_undying",
             "minecraft:end_crystal 64"
           ],
-          "worth": 0.008
+          "worth": 0.8
         },
         {
           "name": "jackpot",
           "weight": 8,
-          "from": 0.03,
-          "to": 0.25,
+          "from": 3,
+          "to": 30,
           "announce": true
         }
       ],
@@ -4073,7 +4177,7 @@
     },
     {
       "name": "Supply Chest",
-      "price": 0.15,
+      "price": 15,
       "color": "#55FF55",
       "description": "no junk. 27 stacks of stuff you actually use, at least one god piece, sometimes a kit.",
       "rolls": 27,
@@ -4104,7 +4208,7 @@
             "minecraft:ender_chest 8",
             "minecraft:anvil 4"
           ],
-          "worth": 0.003
+          "worth": 0.3
         },
         {
           "name": "good",
@@ -4132,7 +4236,7 @@
             "minecraft:experience_bottle 64",
             "minecraft:ender_pearl 16"
           ],
-          "worth": 0.003
+          "worth": 0.3
         },
         {
           "name": "rare",
@@ -4172,13 +4276,13 @@
             "minecraft:totem_of_undying",
             "minecraft:end_crystal 64"
           ],
-          "worth": 0.01
+          "worth": 1
         },
         {
           "name": "jackpot",
           "weight": 60,
-          "from": 0.1,
-          "to": 0.35,
+          "from": 10,
+          "to": 45,
           "announce": true
         }
       ],
@@ -4187,7 +4291,7 @@
     },
     {
       "name": "Contraband Chest",
-      "price": 0.49,
+      "price": 79,
       "color": "#FF55FF",
       "description": "pvp loot with at least one full kit, and a small shot at something straight up illegal.",
       "rolls": 27,
@@ -4218,7 +4322,7 @@
             "minecraft:experience_bottle 64",
             "minecraft:ender_pearl 16"
           ],
-          "worth": 0.004
+          "worth": 0.4
         },
         {
           "name": "rare",
@@ -4258,13 +4362,13 @@
             "minecraft:totem_of_undying",
             "minecraft:end_crystal 64"
           ],
-          "worth": 0.01
+          "worth": 1
         },
         {
           "name": "jackpot",
           "weight": 300,
-          "from": 0.1,
-          "to": 0.35
+          "from": 20,
+          "to": 80
         },
         {
           "name": "contraband",
@@ -4287,7 +4391,7 @@
     },
     {
       "name": "Forbidden Chest",
-      "price": 0.99,
+      "price": 125,
       "color": "#FFAA00",
       "description": "god gear and kits. about 1 in 5 has something illegal, 1 in 40 has tesla-tier op shit, and somewhere in here is a 99-stack.",
       "rolls": 27,
@@ -4330,12 +4434,13 @@
             "minecraft:totem_of_undying",
             "minecraft:end_crystal 64"
           ],
-          "worth": 0.01
+          "worth": 1
         },
         {
           "name": "jackpot",
           "weight": 20000,
-          "from": 0.25
+          "from": 25,
+          "to": 150
         },
         {
           "name": "contraband",
@@ -4395,5 +4500,6 @@
     346,
     347,
     348
-  ]
+  ],
+  "_dollar_prices": true
 }

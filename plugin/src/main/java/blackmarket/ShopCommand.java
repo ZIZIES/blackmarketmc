@@ -177,7 +177,7 @@ final class ShopCommand implements TabExecutor {
         Box reg = q.order().region();
         s.sendMessage(Msg.ok("order: " + q.slots() + " slot(s), " + (reg == null
                 ? "random drop within " + r.randomRadius() + " of 0,0 (free)"
-                : "drop in " + reg + " (+" + Rules.tokens(q.feeCt()) + " tk)")));
+                : "drop in " + reg + " (+" + r.fmt(q.feeCt()) + ")")));
         int shown = 0;
         for (Quote.Priced p : q.lines()) {
             if (shown++ == SHOW_LINES) {
@@ -186,7 +186,7 @@ final class ShopCommand implements TabExecutor {
             }
             String name = p.entry().name();
             if (name.length() > 32) name = name.substring(0, 31) + "~";
-            s.sendMessage(Msg.info("  " + p.qty() + "x #" + p.entry().idx() + " " + name + "  " + Rules.tokens(p.ct()) + " tk"));
+            s.sendMessage(Msg.info("  " + p.qty() + "x #" + p.entry().idx() + " " + name + "  " + r.fmt(p.ct())));
         }
         s.sendMessage(Msg.ok("total: " + r.fmt(q.totalCt())));
     }
